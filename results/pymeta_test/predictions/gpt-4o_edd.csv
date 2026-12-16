@@ -1,0 +1,4866 @@
+submission_id,pred_en,pred_zh
+100012,Logic,Logic
+100025,No Error,No Error
+100037,No Error,No Error
+100038,No Error,No Error
+100040,Name,Name
+100057,UnboundLocal,UnboundLocal
+100062,Logic,Logic
+100066,Other,Other
+100068,Logic,Logic
+100069,Logic,Logic
+100080,No Error,No Error
+100104,No Error,No Error
+100111,Type,Type
+100119,Type,Type
+100120,Type,Type
+100131,Syntax,Syntax
+100137,Logic,Logic
+100145,No Error,No Error
+100148,No Error,No Error
+100150,Indentation,Indentation
+100152,No Error,No Error
+100154,Syntax,Syntax
+100221,Syntax,Syntax
+100258,Logic,Logic
+100269,Logic,Logic
+100311,No Error,No Error
+100319,UnboundLocal,UnboundLocal
+100342,Logic,Logic
+100344,No Error,No Error
+100369,Logic,Logic
+100371,No Error,No Error
+100374,Logic,Logic
+100381,No Error,No Error
+100384,Syntax,Syntax
+100400,Logic,Logic
+100403,No Error,No Error
+100411,Logic,No Error
+100433,No Error,No Error
+100444,No Error,No Error
+100458,Logic,Logic
+100489,Logic,Logic
+100508,Logic,Logic
+100510,No Error,No Error
+100528,Syntax,Syntax
+100539,No Error,No Error
+100540,No Error,No Error
+100560,Logic,Logic
+100567,Syntax,Syntax
+100569,No Error,No Error
+100579,No Error,No Error
+100597,Logic,Logic
+100601,Logic,Logic
+100645,Name,Name
+100674,No Error,No Error
+100676,No Error,No Error
+100684,Logic,Logic
+100686,Logic,Logic
+100687,Syntax,Syntax
+100707,Logic,Logic
+100712,Logic,Logic
+100716,Logic,Logic
+100765,No Error,No Error
+100776,No Error,No Error
+100822,Logic,Logic
+100828,Logic,Type
+100837,Logic,Logic
+100860,No Error,No Error
+100886,No Error,No Error
+100897,Logic,Logic
+100901,Logic,Logic
+100917,No Error,No Error
+100923,No Error,No Error
+100925,No Error,No Error
+100928,Logic,Logic
+100932,No Error,No Error
+100966,Syntax,Syntax
+100971,No Error,No Error
+100973,Syntax,Syntax
+100994,Type,Type
+101000,Index,Logic
+101005,No Error,No Error
+101017,Logic,Logic
+101049,Logic,Logic
+101052,Logic,Logic
+101065,No Error,No Error
+101093,Logic,Logic
+101109,No Error,No Error
+101143,Logic,Logic
+101154,Logic,Logic
+101171,Syntax,Syntax
+101177,No Error,No Error
+101188,No Error,No Error
+101193,Logic,Logic
+101195,Logic,Logic
+101199,No Error,No Error
+101219,Indentation,Indentation
+101224,Logic,Logic
+101229,No Error,No Error
+101260,No Error,No Error
+101270,Name,Name
+101276,Indentation,Indentation
+101281,Syntax,Syntax
+101283,Logic,Logic
+101287,Logic,Logic
+101291,Logic,Logic
+101308,Logic,Logic
+101309,Logic,Logic
+101319,Syntax,Syntax
+101325,No Error,Logic
+101341,No Error,No Error
+101342,No Error,No Error
+101343,UnboundLocal,UnboundLocal
+101352,No Error,No Error
+101367,Logic,Logic
+101372,Logic,Logic
+101410,Name,Name
+101421,Index,Index
+101426,Logic,Logic
+101433,No Error,No Error
+101441,Logic,Logic
+101463,Logic,Logic
+101485,Logic,Logic
+101492,No Error,No Error
+101499,Logic,Logic
+101502,Logic,Logic
+101505,Type,Type
+101567,Index,Index
+101590,No Error,No Error
+101600,Logic,Logic
+101621,Logic,Logic
+101648,No Error,No Error
+101654,Logic,Logic
+101663,Logic,Logic
+101666,Name,Name
+101675,No Error,No Error
+101678,No Error,No Error
+101697,Logic,Logic
+101703,Type,Type
+101736,No Error,No Error
+101737,Syntax,Syntax
+101741,Syntax,Syntax
+101748,Logic,Logic
+101760,Logic,Logic
+101787,No Error,No Error
+101807,Logic,Logic
+101847,No Error,No Error
+101848,No Error,No Error
+101864,No Error,No Error
+101866,No Error,No Error
+101929,Logic,Logic
+101940,No Error,No Error
+101944,Logic,Logic
+101948,No Error,No Error
+101952,No Error,No Error
+101957,Logic,Logic
+101961,Logic,Logic
+101982,No Error,No Error
+101991,No Error,No Error
+101995,Indentation,Indentation
+101999,Syntax,Syntax
+102003,No Error,No Error
+102014,Logic,Logic
+102034,Logic,Logic
+102043,Logic,Logic
+102048,No Error,No Error
+102049,Logic,Logic
+102073,Name,Name
+102075,Indentation,Indentation
+102108,No Error,No Error
+102129,No Error,No Error
+102130,Logic,Logic
+102149,No Error,No Error
+102162,Syntax,Syntax
+102180,Logic,Logic
+102181,Logic,Logic
+102182,No Error,No Error
+102187,No Error,No Error
+102211,No Error,No Error
+102212,Syntax,Syntax
+102224,No Error,No Error
+102236,Logic,Logic
+102244,Other,Other
+102246,Logic,Logic
+102265,No Error,No Error
+102267,Name,Name
+102287,No Error,No Error
+102289,No Error,No Error
+102295,Logic,Logic
+102297,Logic,Logic
+102326,Logic,Logic
+102337,Logic,Logic
+102379,Logic,Logic
+102384,No Error,No Error
+102390,Indentation,Indentation
+102396,Syntax,Syntax
+102398,Syntax,Syntax
+102402,Logic,Logic
+102409,Logic,Logic
+102411,Logic,Logic
+102424,Logic,Logic
+102431,Logic,Logic
+102439,Key,Key
+102440,Other,Other
+102447,No Error,No Error
+102454,No Error,No Error
+102458,UnboundLocal,UnboundLocal
+102468,Logic,Logic
+102483,Type,Type
+102486,No Error,No Error
+102502,No Error,No Error
+102510,No Error,No Error
+102521,No Error,No Error
+102532,Name,Name
+102533,Syntax,Syntax
+102535,UnboundLocal,Name
+102545,Syntax,Syntax
+102558,Logic,Logic
+102601,Name,Name
+102608,No Error,No Error
+102621,No Error,No Error
+102638,No Error,No Error
+102642,Name,Name
+102658,Logic,Logic
+102663,Logic,Logic
+102676,Logic,Logic
+102679,No Error,No Error
+102713,No Error,No Error
+102722,No Error,No Error
+102726,Syntax,Syntax
+102735,Logic,No Error
+102738,No Error,No Error
+102740,No Error,No Error
+102753,Recursion,Recursion
+102760,Logic,Logic
+102774,Name,Name
+102783,Logic,Logic
+102784,Name,Name
+102792,No Error,No Error
+102793,Syntax,Syntax
+102825,Name,Name
+102827,Name,Name
+102834,Syntax,Syntax
+102849,Syntax,Syntax
+102875,Logic,Logic
+102882,No Error,No Error
+102886,Name,Name
+102891,Indentation,Indentation
+102917,Logic,Logic
+102922,No Error,No Error
+102961,No Error,No Error
+102963,Logic,Logic
+102964,Logic,Logic
+102968,Syntax,Syntax
+102973,Logic,Logic
+102998,Logic,Logic
+103020,No Error,No Error
+103029,Logic,Logic
+103062,Logic,Logic
+103099,No Error,No Error
+103101,No Error,No Error
+103103,Logic,Logic
+103114,No Error,No Error
+103122,Name,Name
+103128,EOF,EOF
+103161,No Error,No Error
+103164,Key,Key
+103173,Logic,Logic
+103185,Logic,Logic
+103189,No Error,No Error
+103197,Logic,Logic
+103217,Syntax,Syntax
+103239,UnboundLocal,UnboundLocal
+103240,Logic,Logic
+103276,No Error,Logic
+103277,Syntax,Syntax
+103297,No Error,No Error
+103298,Logic,Logic
+103308,No Error,No Error
+103331,Logic,Logic
+103332,Type,Type
+103338,Logic,Logic
+103352,Logic,Logic
+103395,Type,Logic
+103398,Logic,Logic
+103411,Logic,Logic
+103484,Name,Name
+103494,Indentation,Indentation
+103497,No Error,No Error
+103531,Type,Type
+103536,No Error,No Error
+103547,EOF,EOF
+103556,Logic,Logic
+103582,No Error,No Error
+103583,Indentation,Indentation
+103587,No Error,No Error
+103588,No Error,No Error
+103610,No Error,No Error
+103620,No Error,No Error
+103625,No Error,No Error
+103626,Indentation,Indentation
+103632,Key,Key
+103654,Logic,Logic
+103655,No Error,No Error
+103657,Logic,Logic
+103658,Logic,Logic
+103719,Syntax,Syntax
+103721,Syntax,Syntax
+103732,No Error,No Error
+103742,No Error,No Error
+103747,Syntax,Syntax
+103764,Logic,Logic
+103778,Syntax,Syntax
+103779,Syntax,Syntax
+103787,Syntax,Syntax
+103808,Name,Name
+103810,Key,Key
+103820,Name,Name
+103842,Logic,Logic
+103855,Logic,Logic
+103884,No Error,No Error
+103894,Syntax,Syntax
+103897,Syntax,Syntax
+103899,No Error,No Error
+103910,No Error,No Error
+103914,Logic,Logic
+103917,Syntax,Syntax
+103922,Logic,Logic
+103937,Logic,Logic
+103939,Logic,Logic
+103942,No Error,No Error
+103945,Syntax,Syntax
+103946,Syntax,Syntax
+103953,No Error,No Error
+103968,Logic,No Error
+103985,Name,Name
+103992,Logic,Logic
+103993,Logic,Logic
+104003,No Error,No Error
+104029,No Error,No Error
+104033,Logic,Logic
+104034,Logic,Logic
+104038,Syntax,Syntax
+104042,Index,Index
+104045,Logic,Logic
+104057,Recursion,Recursion
+104071,Logic,Logic
+104077,Type,Type
+104085,Logic,Logic
+104092,UnboundLocal,UnboundLocal
+104097,Type,Type
+104099,Key,Key
+104103,Tab,Tab
+104148,Logic,Logic
+104159,No Error,No Error
+104167,Logic,Logic
+104182,UnboundLocal,UnboundLocal
+104184,Logic,Logic
+104187,Indentation,Indentation
+104188,Type,Type
+104206,No Error,No Error
+104263,Syntax,Syntax
+104302,No Error,No Error
+104306,Type,Type
+104339,Logic,Type
+104341,No Error,No Error
+104346,No Error,No Error
+104350,No Error,No Error
+104385,Syntax,Syntax
+104402,No Error,No Error
+104405,No Error,No Error
+104423,No Error,No Error
+104428,No Error,No Error
+104451,Logic,Logic
+104457,Logic,Logic
+104461,Logic,Logic
+104487,Index,Index
+104490,Logic,Logic
+104497,No Error,No Error
+104509,Type,Type
+104530,Logic,Logic
+104537,No Error,No Error
+104545,Index,Index
+104550,No Error,No Error
+104561,No Error,No Error
+104567,Logic,Logic
+104575,Logic,Logic
+104589,Logic,Logic
+104590,No Error,No Error
+104598,Type,Type
+104603,Name,Name
+104635,Logic,Logic
+104645,Type,Type
+104648,Logic,Logic
+104658,No Error,No Error
+104664,No Error,No Error
+104674,Key,Key
+104678,Syntax,Syntax
+104682,Syntax,Syntax
+104683,Syntax,Syntax
+104716,Logic,Logic
+104727,No Error,No Error
+104728,Name,Name
+104781,Logic,No Error
+104801,Logic,Logic
+104805,Indentation,Indentation
+104818,No Error,No Error
+104873,No Error,No Error
+104875,No Error,No Error
+104897,Syntax,Syntax
+104914,Name,Name
+104935,No Error,No Error
+104938,No Error,No Error
+104961,No Error,No Error
+104980,Logic,Logic
+104981,No Error,No Error
+104983,Syntax,Syntax
+104996,Logic,Logic
+104998,No Error,No Error
+105001,Logic,Logic
+105006,Name,Name
+105030,Syntax,Syntax
+105040,Logic,Logic
+105046,Logic,Logic
+105065,No Error,No Error
+105094,Name,Name
+105124,Name,Name
+105128,No Error,No Error
+105136,No Error,No Error
+105152,Indentation,Indentation
+105164,Name,Name
+105166,Type,Logic
+105193,Syntax,Syntax
+105235,No Error,No Error
+105237,No Error,No Error
+105246,Logic,Logic
+105256,No Error,No Error
+105290,Logic,Logic
+105295,Syntax,Syntax
+105302,No Error,No Error
+105307,Syntax,Syntax
+105366,Logic,Logic
+105369,Name,Name
+105380,Logic,Logic
+105386,Logic,Logic
+105400,Logic,Logic
+105404,Name,Name
+105405,No Error,No Error
+105407,No Error,No Error
+105412,Type,Type
+105419,Logic,Logic
+105420,No Error,No Error
+105428,Type,Type
+105434,No Error,No Error
+105435,Syntax,Syntax
+105438,Logic,Logic
+105449,Name,Name
+105452,No Error,No Error
+105453,Syntax,Syntax
+105463,No Error,No Error
+105497,No Error,No Error
+105521,No Error,No Error
+105553,No Error,No Error
+105558,Logic,Logic
+105562,Syntax,Syntax
+105575,Indentation,Indentation
+105576,Logic,Logic
+105592,Logic,Logic
+105595,No Error,No Error
+105601,Logic,Logic
+105610,Syntax,Syntax
+105634,Logic,Logic
+105636,No Error,No Error
+105674,Syntax,Syntax
+105678,No Error,No Error
+105683,No Error,No Error
+105693,Logic,Logic
+105719,Logic,Logic
+105731,No Error,No Error
+105734,Indentation,Indentation
+105755,Syntax,Syntax
+105765,Type,Type
+105769,Logic,Type
+105772,Syntax,Syntax
+105784,Logic,Logic
+105785,Logic,Logic
+105789,No Error,No Error
+105793,No Error,Logic
+105806,Logic,Logic
+105811,Logic,Logic
+105819,Name,Name
+105837,Indentation,Indentation
+105839,Logic,Logic
+105852,Syntax,Syntax
+105868,Syntax,Syntax
+105904,Logic,Logic
+105912,Syntax,Syntax
+105918,Logic,Logic
+105931,Type,Logic
+105942,No Error,No Error
+105959,Recursion,Recursion
+105967,Name,Name
+105975,Logic,No Error
+105986,No Error,No Error
+105988,Logic,Logic
+106005,Logic,Logic
+106013,Type,Type
+106024,Logic,Logic
+106028,Logic,Logic
+106037,Syntax,Syntax
+106060,Syntax,Syntax
+106070,No Error,No Error
+106093,Logic,Logic
+106127,Logic,Logic
+106130,Logic,Logic
+106131,Logic,Logic
+106137,No Error,No Error
+106140,Indentation,Indentation
+106144,Syntax,Syntax
+106150,Name,Name
+106157,Type,Type
+106158,Name,Name
+106162,Logic,Logic
+106166,Logic,Logic
+106203,No Error,No Error
+106207,Name,Name
+106219,No Error,No Error
+106220,No Error,No Error
+106221,No Error,No Error
+106224,Key,Key
+106232,No Error,Type
+106245,No Error,No Error
+106254,Name,Name
+106264,Logic,Logic
+106270,Logic,Logic
+106271,Logic,Logic
+106274,No Error,No Error
+106280,No Error,No Error
+106295,Syntax,Syntax
+106337,Logic,Logic
+106339,Logic,Logic
+106345,Type,Type
+106359,Logic,Logic
+106367,No Error,No Error
+106371,Logic,Logic
+106428,Logic,Logic
+106430,No Error,No Error
+106441,Logic,Logic
+106450,Tab,Tab
+106465,EOF,EOF
+106472,No Error,No Error
+106515,Logic,Logic
+106523,Logic,Logic
+106543,No Error,No Error
+106576,Syntax,Syntax
+106586,No Error,Logic
+106587,Key,Key
+106596,Syntax,Syntax
+106606,No Error,No Error
+106620,Logic,Logic
+106636,No Error,No Error
+106650,Syntax,Syntax
+106669,Indentation,Indentation
+106687,Type,Type
+106723,Logic,Logic
+106735,No Error,No Error
+106749,Logic,Logic
+106759,Syntax,Syntax
+106768,Type,Type
+106773,Logic,Logic
+106781,Syntax,Syntax
+106800,No Error,No Error
+106820,No Error,No Error
+106825,Name,Name
+106836,No Error,No Error
+106854,Syntax,Syntax
+106861,Name,Name
+106870,No Error,No Error
+106885,Syntax,Syntax
+106887,Key,Key
+106889,No Error,No Error
+106920,No Error,No Error
+106969,No Error,No Error
+106972,No Error,No Error
+106973,Syntax,Syntax
+106977,No Error,Logic
+106988,No Error,No Error
+106991,Recursion,Recursion
+107002,Key,Key
+107003,No Error,No Error
+107009,Name,Name
+107015,Type,Type
+107024,Logic,Logic
+107039,No Error,No Error
+107044,Type,Type
+107046,No Error,No Error
+107048,Name,Name
+107049,Logic,Logic
+107050,Key,Key
+107051,Type,Type
+107100,Logic,Logic
+107120,Logic,Logic
+107142,Logic,Logic
+107144,Indentation,Indentation
+107149,Key,Key
+107154,No Error,No Error
+107167,Logic,Logic
+107173,No Error,No Error
+107174,No Error,No Error
+107179,No Error,Logic
+107195,Logic,Logic
+107197,No Error,No Error
+107201,Logic,Logic
+107209,Name,Name
+107226,No Error,No Error
+107230,Logic,Logic
+107244,Syntax,Syntax
+107249,No Error,No Error
+107257,No Error,No Error
+107277,Syntax,Syntax
+107327,Logic,Logic
+107328,UnboundLocal,UnboundLocal
+107330,Logic,Logic
+107341,No Error,No Error
+107343,UnboundLocal,UnboundLocal
+107359,No Error,No Error
+107381,Key,Key
+107412,Type,Type
+107428,UnboundLocal,UnboundLocal
+107448,Logic,Logic
+107456,Syntax,Syntax
+107457,Syntax,Syntax
+107472,Logic,Logic
+107503,Key,Key
+107512,No Error,No Error
+107515,No Error,No Error
+107517,Logic,Logic
+107528,Logic,Logic
+107561,Name,Name
+107577,Logic,Logic
+107578,Logic,Logic
+107587,Name,Name
+107616,Syntax,Syntax
+107636,Name,Name
+107641,Logic,Logic
+107643,Logic,Logic
+107644,No Error,No Error
+107664,No Error,No Error
+107679,Name,Name
+107686,No Error,No Error
+107701,No Error,No Error
+107711,No Error,No Error
+107720,No Error,No Error
+107722,Tab,Tab
+107747,Logic,Logic
+107763,No Error,No Error
+107788,Logic,Logic
+107825,Logic,Logic
+107838,Syntax,Syntax
+107883,No Error,No Error
+107897,Syntax,Syntax
+107906,Logic,Logic
+107931,Logic,Logic
+107933,Logic,Logic
+107943,Logic,Logic
+107957,Logic,Logic
+107963,Logic,Logic
+107973,Name,Name
+107981,No Error,No Error
+107991,Logic,Logic
+107999,No Error,No Error
+108006,Syntax,Syntax
+108018,Syntax,Syntax
+108027,Logic,Logic
+108046,Indentation,Indentation
+108048,No Error,No Error
+108056,No Error,No Error
+108066,Syntax,Syntax
+108077,No Error,No Error
+108087,Syntax,Syntax
+108103,Other,Logic
+108117,Logic,Logic
+108125,Logic,Logic
+108136,Type,Type
+108139,Logic,Logic
+108159,Logic,Logic
+108195,Key,Key
+108222,No Error,No Error
+108263,Syntax,Syntax
+108303,No Error,No Error
+108310,Logic,Logic
+108311,Logic,Logic
+108324,Syntax,Syntax
+108325,Logic,Logic
+108334,Logic,Logic
+108338,No Error,No Error
+108351,No Error,No Error
+108356,Logic,Logic
+108360,No Error,No Error
+108364,Logic,Logic
+108367,No Error,No Error
+108368,Type,Type
+108376,Other,Other
+108377,Syntax,Syntax
+108404,Logic,Logic
+108414,Logic,Logic
+108427,Syntax,Syntax
+108430,Type,Type
+108432,Name,Name
+108441,Logic,Logic
+108445,No Error,No Error
+108464,Logic,Logic
+108487,Name,Name
+108502,Logic,Type
+108504,Logic,Logic
+108506,Syntax,Syntax
+108507,Key,Key
+108514,Type,Type
+108517,No Error,No Error
+108554,No Error,No Error
+108578,No Error,No Error
+108581,No Error,No Error
+108594,Tab,Tab
+108603,No Error,Logic
+108606,Logic,Logic
+108608,Logic,Logic
+108619,Syntax,Syntax
+108620,Name,Name
+108648,Value,Value
+108650,No Error,No Error
+108652,No Error,No Error
+108671,No Error,No Error
+108695,Name,Name
+108715,Logic,Logic
+108719,Logic,No Error
+108737,No Error,No Error
+108765,Name,Name
+108766,Logic,No Error
+108772,Name,Name
+108787,No Error,No Error
+108791,Syntax,Syntax
+108807,Logic,Logic
+108818,Logic,Logic
+108831,No Error,No Error
+108841,No Error,No Error
+108846,Logic,Logic
+108859,No Error,No Error
+108860,Name,Name
+108868,Name,Name
+108876,No Error,No Error
+108877,Logic,Logic
+108916,Key,Key
+108938,No Error,No Error
+108940,No Error,No Error
+108948,No Error,No Error
+108962,Name,Name
+108982,No Error,No Error
+108991,No Error,No Error
+109005,Logic,Logic
+109017,Key,Key
+109065,Logic,Logic
+109077,Value,Value
+109091,Logic,Logic
+109093,Logic,Logic
+109113,No Error,No Error
+109117,Syntax,Syntax
+109124,Logic,Logic
+109155,Logic,Logic
+109161,No Error,No Error
+109164,No Error,No Error
+109177,Logic,Logic
+109191,Type,Type
+109193,Logic,Logic
+109209,No Error,Logic
+109215,Type,Type
+109244,UnboundLocal,UnboundLocal
+109248,Logic,Logic
+109250,No Error,No Error
+109259,UnboundLocal,UnboundLocal
+109265,Name,Name
+109266,Name,Name
+109271,No Error,No Error
+109278,Type,Type
+109283,No Error,No Error
+109289,Syntax,Syntax
+109293,Type,Type
+109297,Logic,Logic
+109306,Syntax,Syntax
+109330,Name,Name
+109339,No Error,No Error
+109364,Logic,Logic
+109377,Syntax,Syntax
+109431,No Error,No Error
+109457,Logic,Logic
+109460,Name,Name
+109461,Logic,Logic
+109468,Logic,Logic
+109506,No Error,No Error
+109510,Logic,Logic
+109512,Logic,Logic
+109516,Logic,Logic
+109518,Logic,Logic
+109559,UnboundLocal,UnboundLocal
+109568,Syntax,Syntax
+109584,No Error,No Error
+109591,Logic,Logic
+109598,Logic,Logic
+109602,Name,Name
+109605,Syntax,Syntax
+109606,No Error,No Error
+109617,No Error,No Error
+109670,Logic,Logic
+109672,Syntax,Syntax
+109678,Key,Key
+109682,Logic,Logic
+109704,No Error,No Error
+109712,No Error,No Error
+109730,Logic,Logic
+109731,Logic,Logic
+109736,No Error,No Error
+109771,No Error,No Error
+109772,Syntax,Indentation
+109816,Logic,Logic
+109819,No Error,No Error
+109836,No Error,No Error
+109871,Name,Name
+109886,No Error,No Error
+109894,Type,Type
+109905,No Error,No Error
+109938,Logic,Logic
+109957,No Error,No Error
+109960,Syntax,Syntax
+109994,Logic,Logic
+110000,Logic,Logic
+110023,Syntax,Syntax
+110052,Logic,Logic
+110075,Logic,Logic
+110077,No Error,No Error
+110089,Indentation,Indentation
+110122,Logic,Logic
+110144,No Error,No Error
+110146,Logic,Logic
+110152,Logic,No Error
+110164,No Error,No Error
+110188,Logic,Logic
+110228,Logic,Logic
+110229,No Error,No Error
+110232,No Error,No Error
+110255,Name,Name
+110267,Logic,Logic
+110270,Logic,Logic
+110276,No Error,No Error
+110278,No Error,No Error
+110281,UnboundLocal,UnboundLocal
+110288,No Error,No Error
+110294,Logic,Logic
+110296,Syntax,Syntax
+110306,Logic,Logic
+110307,Syntax,Syntax
+110310,No Error,No Error
+110314,No Error,No Error
+110374,No Error,No Error
+110378,Logic,Logic
+110392,Logic,Logic
+110396,Logic,Logic
+110400,No Error,No Error
+110402,Name,Name
+110410,Logic,Logic
+110421,Logic,Logic
+110422,Syntax,Syntax
+110456,Logic,Logic
+110458,Logic,Logic
+110466,Value,Value
+110499,Type,Type
+110500,Syntax,Syntax
+110501,Logic,Logic
+110523,No Error,No Error
+110542,Logic,Logic
+110544,Syntax,Syntax
+110548,Logic,Logic
+110559,No Error,No Error
+110587,UnboundLocal,UnboundLocal
+110615,No Error,No Error
+110616,Logic,Logic
+110621,Other,Other
+110679,Logic,Logic
+110685,Logic,Logic
+110688,Syntax,Syntax
+110734,Syntax,Syntax
+110738,Type,Type
+110739,Name,Name
+110741,Syntax,Syntax
+110753,No Error,No Error
+110756,No Error,No Error
+110758,Logic,Logic
+110775,No Error,No Error
+110806,Logic,Logic
+110825,No Error,No Error
+110828,No Error,No Error
+110850,Logic,Logic
+110858,Name,Name
+110871,Syntax,Syntax
+110880,No Error,No Error
+110883,Logic,Logic
+110886,UnboundLocal,UnboundLocal
+110890,Logic,Logic
+110915,Logic,Logic
+110942,No Error,No Error
+110957,Indentation,Indentation
+110961,No Error,No Error
+111010,No Error,No Error
+111045,Type,Type
+111049,Syntax,Syntax
+111053,No Error,No Error
+111056,No Error,No Error
+111060,Logic,Logic
+111065,Indentation,Indentation
+111076,Syntax,Syntax
+111093,Type,Type
+111094,No Error,No Error
+111136,EOF,EOF
+111157,Logic,Logic
+111172,No Error,No Error
+111221,Syntax,Syntax
+111223,Logic,Logic
+111243,Key,Key
+111247,No Error,No Error
+111251,Logic,Logic
+111266,Type,Type
+111270,No Error,No Error
+111273,No Error,No Error
+111279,Indentation,Indentation
+111301,No Error,No Error
+111306,No Error,No Error
+111311,UnboundLocal,UnboundLocal
+111317,Logic,Logic
+111322,No Error,No Error
+111324,No Error,No Error
+111328,Logic,Logic
+111338,Logic,Logic
+111344,Logic,Logic
+111374,Syntax,Syntax
+111377,Logic,Logic
+111385,Logic,Logic
+111389,Recursion,Recursion
+111436,Logic,Logic
+111438,Logic,Logic
+111446,Logic,Logic
+111476,Logic,Logic
+111481,No Error,No Error
+111483,Logic,No Error
+111485,Syntax,Syntax
+111489,Name,Name
+111505,No Error,No Error
+111506,Logic,Logic
+111507,Logic,Logic
+111514,No Error,No Error
+111516,Logic,Logic
+111530,Logic,Logic
+111558,No Error,No Error
+111563,No Error,No Error
+111569,No Error,No Error
+111583,Syntax,Syntax
+111607,Logic,Logic
+111618,No Error,No Error
+111619,No Error,No Error
+111626,Syntax,Syntax
+111720,No Error,No Error
+111731,Other,Other
+111756,Type,Type
+111768,No Error,No Error
+111770,Type,Type
+111774,No Error,No Error
+111777,Logic,Logic
+111781,Logic,Logic
+111797,Syntax,Syntax
+111820,Logic,Logic
+111821,Syntax,Syntax
+111847,Syntax,Syntax
+111861,Syntax,Syntax
+111873,No Error,No Error
+111877,No Error,No Error
+111893,No Error,No Error
+111900,Logic,Logic
+111909,No Error,No Error
+111937,Logic,No Error
+111942,Logic,Logic
+111946,Type,Type
+111950,No Error,No Error
+111961,No Error,No Error
+111967,Logic,Logic
+111968,Logic,Logic
+111980,No Error,No Error
+112025,Indentation,Indentation
+112040,Logic,Logic
+112050,Name,Name
+112074,No Error,No Error
+112082,No Error,No Error
+112091,No Error,No Error
+112094,No Error,No Error
+112099,Name,Name
+112100,No Error,No Error
+112104,Value,Value
+112114,Syntax,Syntax
+112124,Logic,Logic
+112129,Indentation,Indentation
+112151,Syntax,Syntax
+112167,Type,Type
+112172,No Error,No Error
+112182,Logic,Logic
+112207,Logic,Logic
+112217,No Error,No Error
+112228,No Error,No Error
+112233,Indentation,Indentation
+112244,Logic,Logic
+112253,Syntax,Syntax
+112258,No Error,Type
+112271,Syntax,Syntax
+112288,Logic,Logic
+112291,No Error,No Error
+112297,Syntax,Syntax
+112302,Syntax,Syntax
+112314,No Error,No Error
+112361,Logic,Logic
+112365,Logic,Logic
+112367,Logic,Logic
+112368,Logic,Logic
+112377,Logic,Logic
+112382,UnboundLocal,UnboundLocal
+112391,Logic,Logic
+112403,Logic,Logic
+112436,Logic,Logic
+112439,No Error,No Error
+112440,Index,Index
+112441,UnboundLocal,UnboundLocal
+112453,Syntax,Syntax
+112458,No Error,No Error
+112468,No Error,No Error
+112474,Logic,Logic
+112478,No Error,No Error
+112481,No Error,No Error
+112493,No Error,No Error
+112503,Indentation,Indentation
+112506,Syntax,Syntax
+112524,Other,Other
+112537,Syntax,Syntax
+112547,No Error,No Error
+112549,Logic,Logic
+112562,Logic,Logic
+112570,Logic,Logic
+112572,Other,Other
+112573,No Error,No Error
+112574,Logic,Logic
+112588,No Error,No Error
+112610,Name,Name
+112633,Syntax,Syntax
+112636,UnboundLocal,UnboundLocal
+112642,Logic,Logic
+112663,Logic,Logic
+112673,Logic,Logic
+112680,Type,Logic
+112683,Key,Key
+112686,Logic,Logic
+112697,No Error,No Error
+112705,No Error,No Error
+112743,No Error,No Error
+112775,No Error,No Error
+112816,No Error,No Error
+112825,Type,Type
+112835,Type,Type
+112837,Logic,Logic
+112848,EOF,EOF
+112850,Logic,Logic
+112870,No Error,No Error
+112896,Logic,Logic
+112899,No Error,No Error
+112911,Type,Type
+112926,No Error,No Error
+112931,No Error,No Error
+112938,No Error,No Error
+113024,No Error,No Error
+113046,Logic,Logic
+113047,Type,Type
+113056,Name,Name
+113081,No Error,No Error
+113093,Logic,Logic
+113097,No Error,No Error
+113115,Logic,Logic
+113129,Logic,Logic
+113134,No Error,No Error
+113143,Indentation,Indentation
+113145,No Error,No Error
+113188,Name,Name
+113190,No Error,No Error
+113192,No Error,No Error
+113194,No Error,No Error
+113214,Syntax,Syntax
+113227,Syntax,Syntax
+113256,No Error,No Error
+113258,No Error,No Error
+113272,No Error,No Error
+113273,Key,Key
+113281,No Error,No Error
+113302,Logic,No Error
+113306,Logic,Logic
+113316,Syntax,Syntax
+113324,Logic,Logic
+113328,Key,Key
+113347,Indentation,Indentation
+113358,Syntax,Syntax
+113363,Logic,Logic
+113397,Logic,Logic
+113401,No Error,No Error
+113418,Type,Type
+113432,No Error,No Error
+113436,Name,Name
+113479,Indentation,Indentation
+113480,Logic,Logic
+113486,No Error,No Error
+113503,Logic,Logic
+113513,Logic,Logic
+113519,No Error,No Error
+113535,Logic,Logic
+113539,No Error,No Error
+113551,Syntax,Syntax
+113571,Logic,Logic
+113575,No Error,No Error
+113582,Logic,Logic
+113606,Logic,Logic
+113615,No Error,No Error
+113660,Logic,Logic
+113667,Logic,Logic
+113672,No Error,No Error
+113677,Logic,Logic
+113726,No Error,No Error
+113742,Indentation,Indentation
+113760,Syntax,Syntax
+113764,Indentation,Indentation
+113771,Logic,Logic
+113789,Syntax,Syntax
+113807,Syntax,Syntax
+113826,Logic,Logic
+113828,No Error,No Error
+113836,Name,Name
+113863,Syntax,Syntax
+113900,Logic,Logic
+113906,Logic,Logic
+113912,Name,Name
+113914,Logic,Logic
+113930,Name,Name
+113934,No Error,No Error
+113942,Syntax,Syntax
+113950,No Error,No Error
+113961,Syntax,Syntax
+113973,Logic,Logic
+113996,No Error,No Error
+113997,Key,Key
+114013,Other,Other
+114022,Logic,Logic
+114028,Index,Index
+114042,Syntax,Syntax
+114053,No Error,No Error
+114058,Syntax,Syntax
+114068,No Error,No Error
+114081,Name,Name
+114083,Indentation,Indentation
+114086,Index,Index
+114098,Syntax,Syntax
+114103,No Error,No Error
+114105,Type,Type
+114106,Name,Name
+114117,Name,Name
+114120,Logic,Logic
+114130,Logic,Logic
+114150,No Error,No Error
+114160,Logic,Logic
+114176,Logic,Logic
+114207,Logic,Logic
+114217,Syntax,Syntax
+114244,Syntax,Syntax
+114247,Logic,Logic
+114257,Syntax,Syntax
+114264,Recursion,Recursion
+114295,Logic,Logic
+114319,Logic,Logic
+114321,Logic,Logic
+114323,No Error,No Error
+114336,Logic,Logic
+114341,Logic,Logic
+114343,Logic,Logic
+114347,No Error,No Error
+114357,No Error,No Error
+114358,Logic,Logic
+114383,No Error,No Error
+114386,Indentation,Indentation
+114394,No Error,No Error
+114396,No Error,No Error
+114402,Logic,Logic
+114412,No Error,No Error
+114437,Logic,Logic
+114456,Syntax,Syntax
+114461,No Error,No Error
+114486,No Error,No Error
+114504,No Error,No Error
+114506,No Error,No Error
+114513,No Error,No Error
+114521,Name,Name
+114525,Logic,Logic
+114527,Logic,Logic
+114528,Logic,Logic
+114532,Name,Name
+114534,Logic,Logic
+114546,Logic,Logic
+114566,Syntax,Syntax
+114573,No Error,No Error
+114595,No Error,No Error
+114596,No Error,No Error
+114602,Logic,Logic
+114609,Syntax,Syntax
+114622,No Error,No Error
+114624,Logic,Logic
+114639,Logic,Logic
+114642,Syntax,Syntax
+114681,No Error,No Error
+114682,Type,Type
+114692,Logic,Logic
+114694,No Error,No Error
+114698,UnboundLocal,UnboundLocal
+114709,Name,Name
+114738,No Error,No Error
+114745,No Error,No Error
+114751,Name,Name
+114759,Name,Name
+114778,No Error,No Error
+114796,Logic,Logic
+114808,Syntax,Syntax
+114818,Logic,Logic
+114829,No Error,No Error
+114838,Logic,Logic
+114839,No Error,No Error
+114850,Name,Name
+114857,No Error,No Error
+114893,Syntax,No Error
+114898,No Error,No Error
+114911,No Error,No Error
+114916,Index,Index
+114938,Logic,Logic
+114939,Logic,Logic
+114941,Logic,Logic
+114945,No Error,No Error
+114946,Logic,Logic
+114953,Logic,Logic
+114983,No Error,No Error
+114997,Logic,Logic
+115003,No Error,No Error
+115013,Logic,Logic
+115014,Name,Name
+115018,No Error,No Error
+115036,Logic,Logic
+115042,Syntax,Syntax
+115046,No Error,No Error
+115051,No Error,No Error
+115110,Name,Name
+115125,Logic,Logic
+115136,Logic,Logic
+115139,Logic,Logic
+115144,Logic,Logic
+115166,No Error,No Error
+115197,Type,Type
+115218,Logic,Logic
+115224,Logic,Logic
+115245,Syntax,Syntax
+115256,Syntax,Syntax
+115264,EOF,EOF
+115265,Index,Index
+115275,Type,Type
+115284,Logic,Logic
+115301,No Error,No Error
+115307,No Error,No Error
+115313,Logic,Logic
+115314,Syntax,Syntax
+115343,Name,Name
+115352,Name,Name
+115357,Name,Name
+115371,Logic,Logic
+115381,Type,Type
+115394,UnboundLocal,UnboundLocal
+115406,Logic,Logic
+115420,Logic,Logic
+115434,Logic,Name
+115456,Logic,Logic
+115463,Type,Type
+115474,Logic,Logic
+115475,Syntax,Syntax
+115485,No Error,No Error
+115494,Key,Key
+115523,Indentation,Indentation
+115524,Syntax,Syntax
+115546,Type,Type
+115547,Logic,Logic
+115556,Name,Name
+115649,Syntax,Syntax
+115650,Logic,Logic
+115660,Logic,Logic
+115662,Tab,Tab
+115664,No Error,No Error
+115671,Logic,Logic
+115708,Recursion,Recursion
+115714,Syntax,Syntax
+115730,Logic,Logic
+115748,No Error,No Error
+115755,Logic,Logic
+115762,Logic,Logic
+115817,Logic,Logic
+115841,Indentation,Syntax
+115843,Key,Key
+115859,No Error,No Error
+115880,Logic,Logic
+115913,No Error,No Error
+115931,No Error,No Error
+115938,Logic,Logic
+115977,Logic,Logic
+115978,Syntax,Syntax
+115989,Name,Name
+116028,Logic,Logic
+116034,No Error,No Error
+116038,No Error,No Error
+116039,Other,Other
+116048,Logic,Logic
+116056,No Error,No Error
+116064,Type,Type
+116070,No Error,No Error
+116075,Logic,Logic
+116083,Syntax,Syntax
+116140,Syntax,Syntax
+116142,Logic,Logic
+116160,UnboundLocal,UnboundLocal
+116173,No Error,No Error
+116192,No Error,No Error
+116218,Logic,Logic
+116223,Logic,Logic
+116237,Logic,Logic
+116241,No Error,No Error
+116242,Type,Type
+116251,No Error,No Error
+116268,Syntax,Syntax
+116274,Logic,Logic
+116292,Indentation,Indentation
+116293,No Error,No Error
+116312,No Error,No Error
+116327,Type,Type
+116335,Key,Key
+116342,Value,Value
+116345,No Error,No Error
+116367,Syntax,Syntax
+116422,Type,Type
+116427,Logic,No Error
+116444,No Error,No Error
+116461,No Error,No Error
+116476,Name,Name
+116492,Logic,Logic
+116503,Indentation,Indentation
+116509,Logic,Logic
+116514,Syntax,Syntax
+116519,No Error,No Error
+116524,Type,Type
+116540,No Error,No Error
+116544,Syntax,Syntax
+116551,No Error,No Error
+116570,Logic,Logic
+116577,Logic,Logic
+116578,No Error,No Error
+116587,Name,Name
+116598,No Error,No Error
+116608,Logic,Logic
+116645,Logic,Logic
+116658,No Error,No Error
+116667,Syntax,Syntax
+116670,No Error,Logic
+116672,Logic,Logic
+116690,Logic,Logic
+116697,Logic,Name
+116706,Logic,Logic
+116709,Logic,Logic
+116714,Indentation,Indentation
+116715,Type,Type
+116720,Logic,Logic
+116740,Indentation,Indentation
+116760,No Error,No Error
+116768,Logic,Logic
+116781,No Error,No Error
+116811,Name,Name
+116828,Logic,Type
+116868,No Error,No Error
+116885,No Error,No Error
+116925,EOF,EOF
+116938,Syntax,Syntax
+116961,No Error,No Error
+116964,EOF,EOF
+116968,Syntax,Syntax
+116979,Syntax,Syntax
+116999,Logic,No Error
+117001,Type,Type
+117005,Logic,Logic
+117028,Logic,Logic
+117032,Logic,Logic
+117070,No Error,No Error
+117075,No Error,No Error
+117085,No Error,No Error
+117091,Syntax,Syntax
+117102,No Error,No Error
+117103,No Error,No Error
+117120,Logic,Logic
+117124,Indentation,Indentation
+117126,Logic,Logic
+117140,No Error,No Error
+117143,Syntax,Syntax
+117148,No Error,No Error
+117155,No Error,No Error
+117168,No Error,No Error
+117171,No Error,No Error
+117176,Type,Type
+117177,No Error,No Error
+117182,No Error,No Error
+117193,Syntax,Syntax
+117196,Name,Name
+117222,No Error,No Error
+117224,Logic,Logic
+117270,Type,Type
+117278,Logic,Logic
+117296,Type,Type
+117298,No Error,No Error
+117300,Syntax,Syntax
+117307,No Error,No Error
+117313,Logic,Logic
+117317,No Error,No Error
+117319,Syntax,Syntax
+117327,Logic,Logic
+117333,No Error,No Error
+117336,Logic,Logic
+117354,No Error,No Error
+117358,Syntax,Syntax
+117373,Syntax,Syntax
+117394,Logic,Logic
+117400,Logic,Logic
+117411,Syntax,Syntax
+117427,No Error,No Error
+117434,Logic,Logic
+117437,Syntax,Syntax
+117453,No Error,No Error
+117456,No Error,No Error
+117461,Logic,Logic
+117487,Name,Name
+117509,Type,Type
+117510,No Error,No Error
+117525,No Error,No Error
+117526,Syntax,Syntax
+117529,No Error,No Error
+117530,Logic,Logic
+117547,Syntax,Syntax
+117594,Name,Name
+117607,Key,Key
+117612,Syntax,Syntax
+117620,Syntax,Syntax
+117623,No Error,No Error
+117627,Type,Type
+117653,No Error,No Error
+117675,No Error,No Error
+117700,Type,Type
+117703,No Error,No Error
+117722,Logic,Logic
+117739,Logic,Logic
+117741,Syntax,Syntax
+117746,Name,Name
+117759,No Error,No Error
+117772,Type,Type
+117782,Logic,Logic
+117784,Logic,Logic
+117785,Name,Name
+117806,No Error,No Error
+117815,Logic,Logic
+117821,Syntax,Syntax
+117832,Syntax,Syntax
+117838,Logic,Logic
+117845,No Error,No Error
+117851,Type,Type
+117856,Syntax,Syntax
+117866,Logic,Logic
+117869,Logic,Logic
+117887,Syntax,Syntax
+117888,Logic,Logic
+117893,No Error,No Error
+117903,No Error,No Error
+117922,No Error,No Error
+117952,No Error,No Error
+117955,No Error,No Error
+117979,No Error,No Error
+117982,Name,Name
+117993,No Error,No Error
+118002,No Error,No Error
+118007,Logic,Logic
+118019,Logic,Logic
+118024,Logic,Logic
+118040,Syntax,Syntax
+118052,No Error,No Error
+118065,Name,Name
+118100,Logic,Logic
+118111,Logic,Logic
+118114,Logic,Logic
+118123,Key,Key
+118155,No Error,No Error
+118166,No Error,No Error
+118169,Syntax,Syntax
+118191,No Error,No Error
+118201,Type,Logic
+118210,No Error,No Error
+118227,No Error,No Error
+118255,Logic,Logic
+118257,Syntax,Syntax
+118258,Logic,Logic
+118271,No Error,No Error
+118280,No Error,No Error
+118286,No Error,No Error
+118298,Logic,Logic
+118302,Logic,Logic
+118307,No Error,No Error
+118314,No Error,No Error
+118389,Logic,Logic
+118396,Logic,Logic
+118399,Logic,Logic
+118400,Logic,Logic
+118411,Name,Name
+118416,No Error,No Error
+118423,No Error,No Error
+118426,No Error,No Error
+118441,No Error,No Error
+118453,Syntax,Syntax
+118455,Logic,Logic
+118462,Name,Name
+118479,Logic,Type
+118525,Logic,Logic
+118538,Syntax,Syntax
+118542,Type,Type
+118547,No Error,No Error
+118551,No Error,No Error
+118562,Key,Key
+118564,Syntax,Syntax
+118570,No Error,No Error
+118572,Logic,Logic
+118577,Name,Name
+118608,Logic,Logic
+118618,No Error,No Error
+118619,No Error,No Error
+118639,Type,Type
+118650,Type,Type
+118652,Logic,Logic
+118673,Name,Name
+118679,Logic,Logic
+118684,Logic,Logic
+118704,Syntax,Syntax
+118715,Logic,Logic
+118727,Logic,Logic
+118730,No Error,No Error
+118732,Key,Key
+118764,Index,Index
+118766,No Error,No Error
+118771,Name,Name
+118785,Logic,Logic
+118794,Logic,Logic
+118797,Type,No Error
+118807,No Error,No Error
+118812,Type,Type
+118830,Syntax,Syntax
+118846,No Error,No Error
+118852,Logic,Logic
+118886,Logic,Logic
+118888,UnboundLocal,UnboundLocal
+118893,Name,Name
+118895,No Error,No Error
+118908,No Error,No Error
+118928,Logic,Logic
+118944,No Error,No Error
+118986,Logic,Logic
+118987,Logic,Logic
+118999,Type,Type
+119002,Logic,Logic
+119018,Logic,Logic
+119033,EOF,EOF
+119034,No Error,No Error
+119052,Logic,Logic
+119075,Syntax,Syntax
+119076,No Error,No Error
+119087,Key,Key
+119099,No Error,No Error
+119105,No Error,No Error
+119135,No Error,No Error
+119164,No Error,No Error
+119175,Logic,Logic
+119188,Logic,Logic
+119201,Logic,Logic
+119204,Indentation,Indentation
+119229,Syntax,Syntax
+119243,Logic,Logic
+119267,Logic,Logic
+119277,Logic,Logic
+119281,Name,Name
+119309,No Error,No Error
+119313,Logic,Logic
+119314,Logic,Logic
+119317,Index,Logic
+119334,Type,Type
+119347,Logic,Logic
+119374,Logic,Logic
+119386,Logic,Logic
+119399,No Error,No Error
+119419,No Error,No Error
+119432,Syntax,Syntax
+119448,Type,Type
+119458,Logic,Logic
+119486,No Error,No Error
+119529,No Error,No Error
+119535,Logic,Logic
+119545,No Error,No Error
+119567,Logic,Logic
+119572,Logic,Logic
+119576,Type,Type
+119595,Logic,Logic
+119615,No Error,No Error
+119618,No Error,No Error
+119638,No Error,No Error
+119642,Logic,Logic
+119666,No Error,No Error
+119682,No Error,No Error
+119687,Key,Key
+119707,Syntax,Syntax
+119722,Type,Type
+119738,No Error,No Error
+119765,No Error,No Error
+119767,No Error,No Error
+119788,Key,Key
+119802,No Error,No Error
+119804,Indentation,Indentation
+119837,Syntax,Syntax
+119872,No Error,No Error
+119878,Name,Name
+119893,No Error,No Error
+119919,UnboundLocal,UnboundLocal
+119923,No Error,No Error
+119929,Logic,Logic
+119940,Logic,Logic
+119948,Logic,Logic
+119952,Syntax,Syntax
+119998,No Error,No Error
+119999,Indentation,Indentation
+120008,Syntax,Syntax
+120015,Logic,Logic
+120023,Logic,Logic
+120053,Logic,Logic
+120067,No Error,No Error
+120074,No Error,No Error
+120076,Type,Type
+120077,Logic,Logic
+120080,Logic,Logic
+120103,Syntax,Syntax
+120108,Type,Type
+120129,No Error,No Error
+120146,No Error,No Error
+120147,Name,Name
+120149,Logic,Logic
+120150,Logic,Logic
+120158,Name,Name
+120195,Syntax,Syntax
+120205,Syntax,Syntax
+120212,Logic,Logic
+120214,Logic,Logic
+120220,No Error,No Error
+120237,Logic,Logic
+120247,No Error,No Error
+120275,Syntax,Syntax
+120278,Logic,Logic
+120284,Logic,Logic
+120310,No Error,No Error
+120312,No Error,No Error
+120321,Logic,Logic
+120325,Logic,Logic
+120334,No Error,No Error
+120377,Logic,Logic
+120379,No Error,No Error
+120382,No Error,No Error
+120386,No Error,No Error
+120405,Syntax,Syntax
+120435,No Error,No Error
+120462,Logic,Logic
+120466,Syntax,Syntax
+120476,Logic,Logic
+120491,No Error,No Error
+120494,Logic,Logic
+120508,Logic,Logic
+120519,Syntax,Syntax
+120524,No Error,No Error
+120543,Index,Index
+120562,Logic,Logic
+120589,Logic,Logic
+120593,Logic,Logic
+120642,Syntax,Syntax
+120657,Logic,Logic
+120675,No Error,No Error
+120700,Name,Name
+120712,No Error,No Error
+120744,Syntax,Syntax
+120745,No Error,No Error
+120748,Logic,Logic
+120750,Logic,Logic
+120754,UnboundLocal,UnboundLocal
+120764,No Error,No Error
+120766,No Error,No Error
+120780,Type,Type
+120804,No Error,No Error
+120820,Logic,Logic
+120827,Logic,Logic
+120829,No Error,No Error
+120830,Logic,Logic
+120834,Logic,Logic
+120839,No Error,No Error
+120848,Key,Key
+120854,No Error,No Error
+120860,No Error,No Error
+120873,Logic,Logic
+120877,Logic,Logic
+120880,No Error,No Error
+120890,Logic,Logic
+120891,Logic,Logic
+120892,Logic,Logic
+120902,Logic,Logic
+120921,No Error,No Error
+120942,Syntax,Syntax
+120948,Logic,Logic
+120971,Logic,Logic
+120983,Logic,Logic
+121005,No Error,No Error
+121014,Logic,Logic
+121025,Logic,Logic
+121032,Logic,Logic
+121039,Recursion,Recursion
+121044,Logic,Logic
+121062,Syntax,Syntax
+121066,Logic,Logic
+121084,Name,Name
+121102,Logic,Logic
+121106,No Error,No Error
+121107,Other,Other
+121118,No Error,No Error
+121121,No Error,No Error
+121142,UnboundLocal,UnboundLocal
+121179,Logic,Logic
+121180,No Error,No Error
+121181,Logic,Logic
+121182,No Error,No Error
+121192,Logic,Logic
+121193,No Error,No Error
+121202,No Error,No Error
+121224,Type,Type
+121236,No Error,No Error
+121242,No Error,No Error
+121244,Logic,Logic
+121252,Syntax,Syntax
+121287,Syntax,Syntax
+121312,No Error,No Error
+121319,Syntax,Syntax
+121329,Logic,Logic
+121330,Logic,Logic
+121355,No Error,No Error
+121357,Value,Value
+121365,Logic,Logic
+121380,Syntax,Syntax
+121382,Name,Name
+121386,No Error,No Error
+121387,Value,Value
+121396,No Error,No Error
+121424,Key,Key
+121425,Logic,Logic
+121442,Logic,Logic
+121466,No Error,Logic
+121468,No Error,Logic
+121489,Name,Name
+121519,No Error,No Error
+121523,Syntax,Syntax
+121531,Syntax,Syntax
+121537,No Error,No Error
+121539,No Error,No Error
+121543,Type,Type
+121549,Syntax,Syntax
+121550,Type,Type
+121552,Syntax,Syntax
+121566,Syntax,Syntax
+121582,Name,Name
+121588,Name,Name
+121591,Syntax,Syntax
+121596,Syntax,Syntax
+121619,Name,Name
+121641,Name,Name
+121642,No Error,No Error
+121656,Type,Type
+121659,Logic,Logic
+121663,Syntax,Syntax
+121669,Syntax,Syntax
+121682,Logic,Logic
+121685,Logic,Logic
+121702,Logic,Logic
+121730,Logic,Logic
+121748,Logic,Logic
+121753,No Error,No Error
+121756,Name,Name
+121788,No Error,No Error
+121789,Logic,Logic
+121800,Logic,Logic
+121824,No Error,No Error
+121836,Logic,Logic
+121852,Logic,Logic
+121863,No Error,No Error
+121864,No Error,No Error
+121867,No Error,No Error
+121868,No Error,No Error
+121874,No Error,No Error
+121896,Logic,Logic
+121902,Logic,Logic
+121906,Logic,Logic
+121926,Logic,Logic
+121931,No Error,No Error
+121933,Logic,Logic
+121936,Type,Type
+121941,Logic,Logic
+121943,Other,Other
+121954,Name,Name
+121971,Syntax,Syntax
+121974,Syntax,Syntax
+121989,Indentation,Indentation
+122022,Logic,Logic
+122025,Type,Type
+122029,Logic,Logic
+122041,Logic,Logic
+122042,No Error,No Error
+122066,No Error,No Error
+122080,Logic,Logic
+122087,No Error,No Error
+122124,Type,Type
+122128,No Error,No Error
+122160,No Error,No Error
+122163,Logic,Logic
+122166,No Error,No Error
+122174,Recursion,Recursion
+122178,No Error,No Error
+122183,UnboundLocal,UnboundLocal
+122190,No Error,No Error
+122193,No Error,No Error
+122197,Logic,Logic
+122201,No Error,No Error
+122202,No Error,No Error
+122234,No Error,Logic
+122240,No Error,No Error
+122268,No Error,Logic
+122290,Indentation,Indentation
+122293,No Error,No Error
+122299,Logic,Logic
+122302,Syntax,Syntax
+122341,UnboundLocal,UnboundLocal
+122365,No Error,No Error
+122388,Key,Key
+122393,Syntax,Syntax
+122397,Logic,Logic
+122400,No Error,No Error
+122416,Name,Name
+122426,No Error,No Error
+122431,Syntax,Syntax
+122437,Logic,Logic
+122440,Logic,Logic
+122456,No Error,No Error
+122457,Type,Type
+122496,Logic,Logic
+122505,Type,Type
+122508,Logic,Index
+122518,No Error,No Error
+122522,Logic,Logic
+122530,No Error,No Error
+122532,Logic,Logic
+122569,Name,Name
+122590,No Error,No Error
+122592,Logic,Logic
+122621,Syntax,Syntax
+122641,No Error,No Error
+122648,Logic,Logic
+122682,UnboundLocal,UnboundLocal
+122686,Logic,Logic
+122702,No Error,No Error
+122703,Key,Key
+122705,Type,Type
+122714,No Error,No Error
+122723,Value,Value
+122757,Logic,Logic
+122770,UnboundLocal,UnboundLocal
+122776,No Error,No Error
+122813,No Error,No Error
+122827,Logic,Logic
+122834,Logic,Logic
+122846,Syntax,Syntax
+122866,No Error,No Error
+122887,Logic,Logic
+122891,Type,Type
+122893,No Error,No Error
+122895,No Error,No Error
+122900,No Error,No Error
+122905,Type,Type
+122906,No Error,No Error
+122935,Logic,Logic
+122936,No Error,No Error
+122937,Syntax,Syntax
+122960,Logic,Logic
+122974,Key,Key
+122978,Indentation,Indentation
+123013,No Error,No Error
+123015,Type,Type
+123027,Name,Name
+123040,No Error,No Error
+123051,No Error,No Error
+123069,Key,Key
+123077,Logic,Logic
+123098,Syntax,Syntax
+123104,No Error,No Error
+123107,Syntax,Syntax
+123123,Indentation,Indentation
+123145,No Error,No Error
+123156,Syntax,Syntax
+123170,Logic,Logic
+123172,No Error,No Error
+123173,No Error,No Error
+123193,Recursion,Recursion
+123199,Syntax,Syntax
+123201,No Error,No Error
+123221,Logic,Logic
+123237,Name,Name
+123238,Logic,Logic
+123244,Syntax,Syntax
+123250,Logic,Logic
+123290,No Error,No Error
+123292,Name,Name
+123306,Logic,Logic
+123321,Syntax,Syntax
+123324,No Error,No Error
+123341,Type,Type
+123346,Logic,Logic
+123352,Syntax,Syntax
+123362,No Error,No Error
+123393,Logic,Logic
+123398,Logic,Logic
+123414,Logic,Logic
+123419,No Error,No Error
+123442,Name,Name
+123451,No Error,No Error
+123455,Logic,Logic
+123467,Key,Key
+123491,Syntax,Syntax
+123519,Logic,Logic
+123524,Logic,Logic
+123561,Indentation,Indentation
+123564,Logic,Logic
+123607,Logic,Logic
+123610,No Error,No Error
+123616,Type,Type
+123619,Syntax,Syntax
+123659,Name,Name
+123661,UnboundLocal,UnboundLocal
+123663,Syntax,Syntax
+123665,No Error,No Error
+123671,Logic,Logic
+123712,No Error,No Error
+123726,Logic,Logic
+123727,Logic,Logic
+123747,Logic,Logic
+123765,EOF,EOF
+123774,Type,Type
+123787,Logic,Logic
+123789,No Error,No Error
+123793,No Error,No Error
+123806,Logic,Logic
+123807,Logic,No Error
+123808,No Error,Logic
+123820,UnboundLocal,UnboundLocal
+123826,No Error,No Error
+123836,Logic,Logic
+123849,Syntax,Syntax
+123856,Logic,Logic
+123865,Syntax,Syntax
+123877,No Error,No Error
+123908,Logic,Logic
+123925,Logic,Logic
+123929,No Error,No Error
+123944,Index,Index
+123946,Key,Key
+123947,Recursion,Recursion
+123950,No Error,No Error
+123958,Logic,Logic
+123960,No Error,No Error
+123972,Logic,Logic
+123973,Logic,Logic
+123989,Logic,Logic
+124000,Syntax,Syntax
+124007,Value,Value
+124021,No Error,No Error
+124035,Logic,No Error
+124044,Name,Name
+124045,Type,Type
+124052,Logic,Logic
+124072,Name,Name
+124079,Logic,Logic
+124085,Indentation,Indentation
+124087,No Error,No Error
+124093,Logic,Logic
+124108,Logic,Logic
+124114,Name,Name
+124121,Syntax,Syntax
+124178,Logic,Logic
+124180,Logic,Logic
+124196,Logic,Logic
+124197,Name,Name
+124209,Syntax,Syntax
+124223,No Error,No Error
+124226,Logic,Logic
+124234,Logic,Logic
+124243,EOF,EOF
+124268,Syntax,Syntax
+124278,Logic,Logic
+124283,No Error,No Error
+124297,Logic,Logic
+124311,EOF,EOF
+124315,Logic,Logic
+124317,No Error,No Error
+124337,Syntax,Syntax
+124367,No Error,No Error
+124386,Logic,Logic
+124404,Syntax,Syntax
+124406,Logic,Logic
+124435,Recursion,Recursion
+124440,No Error,No Error
+124475,Logic,Logic
+124488,Logic,Logic
+124494,Name,Name
+124504,Other,Other
+124507,Name,Name
+124517,No Error,No Error
+124524,No Error,No Error
+124532,Logic,Logic
+124547,No Error,No Error
+124574,No Error,No Error
+124611,Logic,Logic
+124636,Logic,No Error
+124644,Indentation,Indentation
+124666,No Error,No Error
+124670,Logic,Indentation
+124674,Logic,Logic
+124692,Logic,Logic
+124696,Type,Type
+124704,Logic,Logic
+124705,No Error,No Error
+124710,No Error,No Error
+124727,No Error,No Error
+124731,Logic,Logic
+124733,Recursion,Recursion
+124735,Name,Name
+124755,Syntax,Syntax
+124766,Logic,Logic
+124771,Logic,Logic
+124787,Syntax,Syntax
+124796,Syntax,Syntax
+124798,Logic,Logic
+124837,Logic,Logic
+124848,No Error,No Error
+124872,Logic,Logic
+124889,Syntax,Syntax
+124899,UnboundLocal,UnboundLocal
+124914,No Error,No Error
+124916,Logic,Logic
+124931,Logic,Logic
+124949,No Error,No Error
+124954,Logic,Logic
+124958,Logic,Logic
+124993,Logic,Logic
+124997,UnboundLocal,UnboundLocal
+124998,No Error,No Error
+125002,Syntax,Syntax
+125027,Logic,Logic
+125033,Logic,Logic
+125036,Logic,Logic
+125037,Logic,Logic
+125045,Logic,Logic
+125063,No Error,No Error
+125066,Logic,Logic
+125068,No Error,No Error
+125106,Syntax,Syntax
+125115,Logic,Logic
+125126,Logic,Logic
+125135,Syntax,Syntax
+125155,Logic,Logic
+125168,Logic,Logic
+125177,Syntax,Syntax
+125197,Logic,Logic
+125199,No Error,No Error
+125205,Indentation,Indentation
+125208,No Error,No Error
+125227,Logic,Logic
+125250,No Error,No Error
+125299,Logic,Logic
+125318,Logic,Logic
+125319,No Error,No Error
+125320,Logic,Logic
+125323,Logic,Logic
+125334,Syntax,Syntax
+125357,Logic,Logic
+125360,No Error,No Error
+125368,Type,Type
+125370,Logic,Logic
+125401,Indentation,Indentation
+125405,Key,Key
+125409,Logic,Logic
+125411,Logic,Logic
+125430,Logic,Logic
+125470,Logic,Logic
+125483,UnboundLocal,UnboundLocal
+125485,Logic,Logic
+125493,Type,Type
+125499,Syntax,Syntax
+125501,Logic,Logic
+125502,Logic,Logic
+125503,Key,Key
+125508,Logic,Logic
+125510,Syntax,Syntax
+125529,Syntax,Syntax
+125580,No Error,No Error
+125592,Type,Type
+125622,Syntax,Syntax
+125629,Logic,No Error
+125647,No Error,No Error
+125670,Logic,Logic
+125675,Type,Type
+125679,Logic,Logic
+125696,Other,Other
+125702,Logic,Logic
+125704,Syntax,Syntax
+125721,Logic,Logic
+125728,No Error,No Error
+125742,Logic,Logic
+125754,No Error,No Error
+125759,Logic,Logic
+125835,Logic,Logic
+125851,No Error,Logic
+125855,Indentation,Indentation
+125863,Logic,No Error
+125869,Logic,Logic
+125875,No Error,No Error
+125886,No Error,No Error
+125909,Logic,Logic
+125913,Value,Logic
+125926,Syntax,Syntax
+125927,Logic,Logic
+125934,Type,Type
+125937,No Error,No Error
+125945,Logic,Logic
+125950,UnboundLocal,UnboundLocal
+125953,Syntax,Syntax
+125968,Key,Key
+125995,Syntax,Syntax
+126008,Name,Name
+126028,Logic,Logic
+126029,No Error,No Error
+126050,Logic,Logic
+126074,Logic,Logic
+126103,Logic,Logic
+126123,No Error,No Error
+126128,No Error,No Error
+126154,Name,Name
+126182,Logic,Logic
+126198,Logic,Logic
+126202,Syntax,Syntax
+126214,Logic,Logic
+126236,No Error,No Error
+126246,No Error,No Error
+126253,Logic,Logic
+126280,Recursion,Recursion
+126285,No Error,No Error
+126292,No Error,No Error
+126305,Syntax,Syntax
+126308,Logic,Logic
+126318,Logic,Logic
+126363,Logic,Logic
+126433,Logic,Logic
+126436,No Error,No Error
+126439,Logic,Logic
+126454,Syntax,Syntax
+126465,No Error,No Error
+126471,Logic,Logic
+126472,Logic,Logic
+126521,No Error,No Error
+126523,Logic,Logic
+126524,Logic,Logic
+126556,Logic,Logic
+126578,Syntax,Syntax
+126583,Logic,Logic
+126592,Syntax,Syntax
+126609,No Error,No Error
+126615,No Error,No Error
+126618,Logic,Logic
+126620,Logic,Logic
+126623,Name,Name
+126626,Logic,Logic
+126635,Syntax,Syntax
+126659,Name,Name
+126701,No Error,No Error
+126708,UnboundLocal,UnboundLocal
+126718,No Error,No Error
+126734,Logic,Logic
+126752,Name,Name
+126753,Name,Name
+126765,No Error,No Error
+126794,Value,Value
+126818,Logic,Logic
+126837,No Error,No Error
+126845,No Error,No Error
+126858,No Error,No Error
+126882,Type,Type
+126886,Logic,Logic
+126887,Logic,Logic
+126907,Name,Name
+126908,Logic,Logic
+126929,Logic,Logic
+126955,No Error,No Error
+126965,Logic,Logic
+126990,Logic,Logic
+126992,Syntax,Syntax
+127015,Type,Type
+127018,No Error,No Error
+127033,Logic,Logic
+127035,No Error,No Error
+127043,Logic,Logic
+127049,Logic,Logic
+127050,No Error,No Error
+127059,No Error,No Error
+127060,Type,Type
+127072,Syntax,Syntax
+127097,Logic,No Error
+127122,No Error,No Error
+127134,Logic,Logic
+127135,Logic,Logic
+127158,No Error,No Error
+127161,Logic,Logic
+127169,Indentation,Indentation
+127178,Logic,Logic
+127188,Type,Type
+127196,Syntax,Syntax
+127197,No Error,No Error
+127199,No Error,No Error
+127203,Logic,Logic
+127204,No Error,No Error
+127229,No Error,No Error
+127230,No Error,No Error
+127247,Logic,Logic
+127248,EOF,EOF
+127277,No Error,No Error
+127280,Key,Key
+127282,No Error,No Error
+127285,Syntax,No Error
+127302,No Error,No Error
+127304,Indentation,Indentation
+127306,No Error,No Error
+127321,Name,Name
+127334,Logic,Logic
+127370,Type,Type
+127385,Recursion,Recursion
+127390,Logic,Logic
+127395,Logic,Logic
+127398,No Error,No Error
+127413,No Error,No Error
+127415,No Error,No Error
+127434,No Error,No Error
+127444,Name,Name
+127454,Logic,Logic
+127457,Logic,Logic
+127474,No Error,No Error
+127478,Logic,Logic
+127513,Logic,Logic
+127514,Logic,Logic
+127532,Key,Key
+127572,Syntax,Syntax
+127586,Logic,Logic
+127591,Name,Name
+127600,No Error,No Error
+127607,Logic,Logic
+127613,Logic,Logic
+127629,No Error,No Error
+127639,Key,Key
+127660,No Error,No Error
+127665,Logic,Logic
+127684,Logic,Logic
+127690,No Error,No Error
+127711,No Error,No Error
+127712,No Error,No Error
+127721,Logic,Logic
+127735,Logic,Logic
+127741,No Error,No Error
+127777,Logic,Logic
+127785,No Error,No Error
+127806,Logic,Logic
+127840,Logic,Logic
+127849,No Error,No Error
+127853,Logic,Logic
+127862,Logic,Logic
+127882,Logic,Logic
+127886,Syntax,Syntax
+127908,No Error,No Error
+127980,No Error,No Error
+127989,Logic,Logic
+127994,No Error,No Error
+127997,Logic,Logic
+127998,No Error,No Error
+128004,Logic,Logic
+128034,Syntax,Syntax
+128039,Syntax,Syntax
+128068,Syntax,Syntax
+128074,Logic,Logic
+128082,EOF,EOF
+128085,Syntax,Syntax
+128092,No Error,No Error
+128117,No Error,No Error
+128129,Logic,Logic
+128132,Logic,Logic
+128138,Logic,Logic
+128157,No Error,No Error
+128158,No Error,No Error
+128222,Syntax,Syntax
+128234,Syntax,Syntax
+128239,Logic,Logic
+128245,Other,Other
+128274,Indentation,Indentation
+128281,Syntax,Syntax
+128290,No Error,No Error
+128292,No Error,No Error
+128302,Logic,Logic
+128306,No Error,No Error
+128307,No Error,No Error
+128316,No Error,No Error
+128319,Logic,Logic
+128343,Syntax,Syntax
+128356,Logic,Logic
+128363,No Error,No Error
+128374,No Error,No Error
+128421,No Error,No Error
+128455,No Error,No Error
+128478,No Error,No Error
+128497,Name,Name
+128511,Syntax,Syntax
+128516,No Error,No Error
+128522,Key,Key
+128526,Logic,Logic
+128527,UnboundLocal,UnboundLocal
+128553,Logic,Logic
+128565,No Error,No Error
+128584,Logic,Logic
+128585,No Error,No Error
+128587,Syntax,Syntax
+128588,Logic,Logic
+128597,Logic,Logic
+128635,Name,Name
+128637,Logic,Logic
+128641,No Error,No Error
+128651,Name,Name
+128655,No Error,No Error
+128658,Logic,Logic
+128663,Type,Type
+128665,Logic,Logic
+128666,No Error,No Error
+128673,No Error,No Error
+128677,No Error,No Error
+128713,Logic,Logic
+128715,No Error,No Error
+128724,No Error,No Error
+128747,Logic,Logic
+128749,Logic,Logic
+128756,Logic,Logic
+128760,Logic,Logic
+128766,No Error,No Error
+128784,Syntax,Syntax
+128791,Indentation,Indentation
+128819,Logic,Logic
+128826,Logic,Logic
+128830,No Error,No Error
+128864,No Error,No Error
+128871,No Error,No Error
+128876,Index,Index
+128883,No Error,No Error
+128889,No Error,No Error
+128905,Logic,Logic
+128914,Indentation,Indentation
+128927,Logic,Logic
+128935,Logic,Logic
+128936,Logic,Logic
+128942,Logic,Logic
+128947,Other,Logic
+128948,Logic,Logic
+128949,No Error,No Error
+128981,Name,Name
+128990,No Error,No Error
+129002,Syntax,Syntax
+129015,Type,Type
+129020,EOF,EOF
+129029,No Error,No Error
+129081,Index,Index
+129091,Logic,Logic
+129096,Name,Name
+129098,No Error,No Error
+129103,Logic,Logic
+129106,No Error,No Error
+129121,Syntax,Syntax
+129134,No Error,No Error
+129144,EOF,EOF
+129154,Indentation,Indentation
+129168,No Error,No Error
+129170,Type,Type
+129199,Logic,Logic
+129204,Key,Key
+129207,No Error,No Error
+129220,Logic,Logic
+129234,No Error,No Error
+129270,Name,Name
+129285,No Error,No Error
+129292,No Error,No Error
+129320,Logic,Logic
+129326,Syntax,Syntax
+129328,Logic,Type
+129346,Logic,Logic
+129350,Logic,Logic
+129352,Syntax,Syntax
+129354,Syntax,Syntax
+129366,Logic,Logic
+129367,Logic,Logic
+129375,Key,Key
+129386,No Error,No Error
+129402,Logic,Logic
+129422,Logic,Logic
+129444,No Error,No Error
+129450,Recursion,Recursion
+129454,No Error,No Error
+129461,No Error,No Error
+129466,Logic,Logic
+129468,No Error,No Error
+129475,Logic,Logic
+129485,No Error,No Error
+129495,Syntax,Syntax
+129501,Logic,Logic
+129524,Logic,Logic
+129527,No Error,No Error
+129540,No Error,No Error
+129544,Key,Key
+129552,Logic,Logic
+129558,Logic,Logic
+129563,No Error,No Error
+129574,Logic,Logic
+129595,Logic,Logic
+129610,Name,Name
+129623,Logic,Logic
+129630,Indentation,Indentation
+129644,No Error,No Error
+129645,Syntax,Syntax
+129659,No Error,No Error
+129669,Type,Type
+129671,Key,Key
+129673,No Error,No Error
+129705,No Error,No Error
+129709,Name,Name
+129721,Syntax,Syntax
+129732,Syntax,Syntax
+129734,No Error,No Error
+129735,No Error,No Error
+129743,Syntax,Syntax
+129746,No Error,No Error
+129754,No Error,No Error
+129782,Syntax,Syntax
+129792,Type,Type
+129823,Logic,Logic
+129868,Logic,Logic
+129871,No Error,No Error
+129911,Recursion,Recursion
+129929,No Error,Logic
+129944,Indentation,Indentation
+129956,Type,Type
+129970,Other,Other
+129972,No Error,No Error
+129981,Logic,Logic
+129986,Key,Key
+129989,Syntax,Syntax
+130019,Logic,Logic
+130034,No Error,No Error
+130040,Logic,Logic
+130042,Name,Name
+130052,No Error,No Error
+130056,No Error,No Error
+130092,No Error,No Error
+130095,No Error,No Error
+130098,Syntax,Syntax
+130108,Name,Name
+130129,No Error,No Error
+130130,Logic,Logic
+130134,No Error,No Error
+130155,Logic,Logic
+130189,Indentation,Indentation
+130210,No Error,No Error
+130221,Logic,Logic
+130228,No Error,No Error
+130253,Logic,Logic
+130275,No Error,No Error
+130278,Logic,Logic
+130290,Type,Type
+130309,Logic,Logic
+130315,Logic,Logic
+130316,No Error,No Error
+130328,No Error,No Error
+130332,Indentation,Indentation
+130339,Logic,Logic
+130341,Logic,Logic
+130345,No Error,No Error
+130358,Logic,Logic
+130369,Key,Key
+130380,Logic,Logic
+130393,Logic,Logic
+130405,Syntax,Syntax
+130430,Other,Other
+130449,Syntax,Syntax
+130467,Logic,No Error
+130491,Logic,Logic
+130505,Indentation,Indentation
+130517,Logic,Logic
+130536,No Error,No Error
+130558,No Error,No Error
+130574,Recursion,Recursion
+130633,Logic,Logic
+130652,Type,Type
+130658,No Error,No Error
+130690,Logic,Logic
+130718,Logic,Logic
+130725,No Error,No Error
+130739,No Error,No Error
+130742,Logic,Logic
+130751,Syntax,Syntax
+130755,No Error,No Error
+130778,Logic,Logic
+130791,Logic,Logic
+130799,No Error,No Error
+130801,Logic,Logic
+130817,Logic,No Error
+130829,Value,Value
+130833,No Error,No Error
+130841,Logic,Logic
+130846,Logic,Logic
+130849,UnboundLocal,UnboundLocal
+130850,Logic,Logic
+130859,Logic,Logic
+130862,Logic,Logic
+130864,No Error,No Error
+130882,No Error,Logic
+130890,No Error,No Error
+130922,Logic,Logic
+130924,No Error,No Error
+130929,Syntax,Syntax
+130930,Logic,Logic
+130937,Key,Key
+130939,Logic,Logic
+130955,Logic,Logic
+130956,Logic,Logic
+130959,Indentation,Indentation
+130967,Logic,Logic
+130976,No Error,No Error
+130982,Logic,Logic
+130989,No Error,No Error
+130999,No Error,No Error
+131006,Logic,Logic
+131009,No Error,No Error
+131026,Logic,Logic
+131047,Logic,Logic
+131069,Logic,Logic
+131070,Logic,Logic
+131088,Logic,Logic
+131102,No Error,No Error
+131103,Logic,Logic
+131130,No Error,No Error
+131173,Syntax,Syntax
+131177,No Error,No Error
+131179,Syntax,Syntax
+131185,Logic,Logic
+131186,Logic,Logic
+131196,Logic,Logic
+131206,Logic,Logic
+131253,Type,Type
+131254,Logic,Logic
+131274,Logic,Logic
+131277,No Error,No Error
+131296,No Error,No Error
+131300,Syntax,Syntax
+131355,Logic,Logic
+131356,No Error,No Error
+131387,Syntax,Syntax
+131396,Logic,Logic
+131424,Syntax,Syntax
+131429,Syntax,Syntax
+131449,Syntax,Syntax
+131450,Value,Value
+131471,No Error,No Error
+131481,Syntax,Syntax
+131483,Syntax,Syntax
+131485,Other,Other
+131492,Logic,Logic
+131527,EOF,EOF
+131535,No Error,No Error
+131567,No Error,No Error
+131574,Logic,Logic
+131581,No Error,No Error
+131586,Logic,Logic
+131588,Logic,Logic
+131595,Logic,Logic
+131598,Logic,Logic
+131633,No Error,No Error
+131637,No Error,No Error
+131642,Syntax,Syntax
+131652,Recursion,Recursion
+131667,Logic,Logic
+131669,No Error,No Error
+131685,No Error,No Error
+131690,Logic,Logic
+131694,No Error,No Error
+131701,Logic,Logic
+131706,Type,Type
+131730,No Error,No Error
+131746,Logic,Logic
+131752,Logic,Logic
+131788,Logic,Logic
+131789,Logic,Logic
+131795,Key,Key
+131799,Logic,Logic
+131800,No Error,No Error
+131805,Logic,Logic
+131811,No Error,No Error
+131817,Indentation,Indentation
+131819,Name,Name
+131832,Type,Type
+131835,Value,Value
+131929,Syntax,Syntax
+131946,Logic,Logic
+131955,No Error,No Error
+131974,No Error,No Error
+131982,EOF,EOF
+131986,No Error,No Error
+131995,No Error,No Error
+132003,Syntax,Syntax
+132006,Logic,Logic
+132009,Logic,Logic
+132011,Logic,Logic
+132021,Logic,Logic
+132056,No Error,No Error
+132073,Logic,Logic
+132074,Syntax,Syntax
+132079,Key,Key
+132090,Logic,Logic
+132103,No Error,No Error
+132115,Syntax,Syntax
+132125,Logic,Logic
+132127,Logic,Logic
+132138,Logic,Logic
+132156,Logic,Logic
+132162,No Error,No Error
+132170,Type,Type
+132179,Key,Key
+132182,Logic,Logic
+132184,No Error,No Error
+132192,Type,Type
+132233,Logic,Logic
+132242,Recursion,Recursion
+132250,No Error,No Error
+132268,Logic,Logic
+132272,No Error,No Error
+132280,Index,Index
+132282,Logic,Logic
+132285,No Error,No Error
+132298,Name,Name
+132303,Logic,Logic
+132326,No Error,No Error
+132338,Logic,Logic
+132362,No Error,No Error
+132364,Logic,Logic
+132366,Logic,Logic
+132375,Name,Name
+132380,Name,Name
+132403,Recursion,Recursion
+132411,No Error,No Error
+132419,Type,Type
+132428,No Error,No Error
+132429,Other,Other
+132441,No Error,No Error
+132465,Logic,Logic
+132488,Logic,Logic
+132499,No Error,No Error
+132501,UnboundLocal,UnboundLocal
+132508,Syntax,Syntax
+132509,Syntax,Syntax
+132522,Logic,Logic
+132540,No Error,No Error
+132593,Syntax,Syntax
+132603,No Error,No Error
+132626,Syntax,Syntax
+132629,Syntax,Syntax
+132647,Logic,Logic
+132657,Logic,Logic
+132662,Logic,Logic
+132692,No Error,No Error
+132707,No Error,No Error
+132708,No Error,No Error
+132724,Syntax,Syntax
+132737,No Error,No Error
+132745,Type,Type
+132746,Type,Type
+132749,Logic,Logic
+132767,No Error,No Error
+132768,Syntax,Syntax
+132797,Indentation,Indentation
+132798,Indentation,Indentation
+132801,Logic,Logic
+132805,Syntax,Syntax
+132812,Logic,Logic
+132818,No Error,No Error
+132840,Logic,Logic
+132870,Type,Type
+132903,No Error,No Error
+132921,No Error,No Error
+132923,Logic,Logic
+132930,Logic,Logic
+132933,Logic,Logic
+132942,No Error,No Error
+132945,Logic,Logic
+132969,Logic,Logic
+132980,Logic,Logic
+132985,No Error,No Error
+133014,No Error,No Error
+133019,Logic,Logic
+133024,No Error,No Error
+133041,Logic,Logic
+133047,Logic,Logic
+133052,Logic,Logic
+133053,Syntax,Syntax
+133064,Syntax,Syntax
+133068,Logic,Logic
+133070,Type,Type
+133072,No Error,No Error
+133081,Logic,Logic
+133115,Type,Type
+133136,No Error,No Error
+133137,No Error,No Error
+133159,Name,Name
+133161,Logic,Logic
+133174,No Error,No Error
+133184,Name,Name
+133217,Type,Type
+133225,Logic,Logic
+133237,No Error,No Error
+133256,No Error,Logic
+133258,Key,Key
+133273,EOF,EOF
+133293,Syntax,Syntax
+133302,Value,Value
+133305,Indentation,Indentation
+133344,Logic,Logic
+133359,Name,Name
+133366,Type,Type
+133368,No Error,No Error
+133400,Logic,Logic
+133426,Syntax,Syntax
+133427,UnboundLocal,UnboundLocal
+133446,Recursion,Recursion
+133449,No Error,No Error
+133460,No Error,No Error
+133494,Type,Type
+133506,Key,Key
+133510,No Error,No Error
+133516,No Error,No Error
+133576,Logic,Logic
+133583,Logic,Logic
+133597,Logic,Logic
+133604,Type,Logic
+133609,Logic,Logic
+133612,Value,Value
+133625,Name,Name
+133646,Logic,Logic
+133678,Logic,Logic
+133686,Logic,Logic
+133718,Logic,Logic
+133723,Logic,Logic
+133756,Logic,Logic
+133768,Logic,Logic
+133769,Logic,Logic
+133787,Logic,Logic
+133791,Name,Name
+133806,Logic,Logic
+133807,Syntax,Syntax
+133823,Logic,Logic
+133826,Syntax,Syntax
+133839,No Error,No Error
+133905,No Error,No Error
+133931,No Error,No Error
+133935,Logic,Logic
+133960,Logic,Logic
+133970,No Error,No Error
+133993,No Error,No Error
+134007,Logic,Logic
+134023,Logic,Logic
+134030,No Error,Logic
+134034,Syntax,Syntax
+134047,Logic,Logic
+134082,Logic,Logic
+134102,No Error,No Error
+134107,No Error,No Error
+134109,No Error,No Error
+134113,Name,Name
+134136,UnboundLocal,UnboundLocal
+134157,Logic,Logic
+134169,Logic,Logic
+134170,No Error,No Error
+134176,Logic,Logic
+134190,Syntax,Syntax
+134223,No Error,No Error
+134242,No Error,No Error
+134263,Logic,Logic
+134285,Index,Index
+134292,Logic,Logic
+134303,Logic,Logic
+134307,No Error,No Error
+134310,No Error,No Error
+134317,No Error,No Error
+134337,No Error,No Error
+134338,No Error,No Error
+134341,Type,Type
+134343,Logic,Logic
+134349,No Error,No Error
+134364,Logic,Logic
+134365,No Error,No Error
+134375,No Error,No Error
+134386,No Error,No Error
+134390,Logic,Logic
+134398,Logic,Logic
+134405,Indentation,Indentation
+134406,No Error,No Error
+134412,Syntax,Syntax
+134414,Index,Index
+134427,Type,Type
+134449,No Error,No Error
+134473,Logic,Logic
+134475,Logic,Logic
+134487,Logic,No Error
+134501,Logic,Logic
+134506,Logic,Logic
+134516,No Error,No Error
+134537,Name,Name
+134562,UnboundLocal,UnboundLocal
+134584,Logic,Logic
+134616,Logic,Logic
+134621,Logic,Logic
+134624,Key,Key
+134644,Logic,Logic
+134654,Logic,Logic
+134657,Syntax,Syntax
+134666,Logic,Logic
+134678,Value,Logic
+134682,Logic,Logic
+134699,No Error,No Error
+134706,Logic,Logic
+134708,Logic,Logic
+134710,No Error,No Error
+134722,No Error,No Error
+134733,Type,Value
+134737,Logic,Logic
+134792,Logic,Logic
+134793,Name,Name
+134802,Logic,Logic
+134817,Logic,Logic
+134824,Logic,Logic
+134829,No Error,No Error
+134832,No Error,No Error
+134834,Type,Type
+134842,Logic,Index
+134866,Logic,Logic
+134871,Syntax,Syntax
+134874,No Error,No Error
+134877,Syntax,Syntax
+134917,No Error,No Error
+134921,No Error,No Error
+134922,No Error,No Error
+134934,No Error,No Error
+134937,Logic,Logic
+134947,Logic,Logic
+134976,No Error,No Error
+134986,No Error,No Error
+134999,Type,Type
+135019,Syntax,Syntax
+135026,Indentation,Indentation
+135059,Logic,Logic
+135078,No Error,No Error
+135090,Type,Type
+135104,Logic,Logic
+135107,Logic,Logic
+135108,No Error,No Error
+135115,Logic,Logic
+135137,No Error,No Error
+135209,Logic,Logic
+135211,Logic,Logic
+135226,No Error,No Error
+135253,Key,Key
+135266,Syntax,Syntax
+135292,Syntax,Syntax
+135297,Logic,Logic
+135298,No Error,No Error
+135306,Logic,Logic
+135311,Logic,Logic
+135321,Logic,Logic
+135323,No Error,No Error
+135331,Logic,Logic
+135368,Key,Key
+135373,No Error,No Error
+135381,Logic,Logic
+135385,No Error,No Error
+135394,No Error,No Error
+135436,No Error,No Error
+135471,Syntax,Syntax
+135473,No Error,No Error
+135483,Logic,Logic
+135504,Logic,Logic
+135507,No Error,No Error
+135508,Type,Type
+135537,Logic,Logic
+135547,No Error,No Error
+135572,Logic,Logic
+135586,No Error,No Error
+135613,No Error,No Error
+135634,Logic,Logic
+135635,No Error,No Error
+135657,Logic,Logic
+135666,Syntax,Syntax
+135713,No Error,No Error
+135765,Index,Index
+135770,No Error,No Error
+135783,No Error,Logic
+135788,No Error,No Error
+135794,Name,Name
+135797,Type,Type
+135808,No Error,No Error
+135812,Logic,Logic
+135821,No Error,No Error
+135869,Type,Type
+135871,Value,Value
+135872,Type,Type
+135885,UnboundLocal,Name
+135888,No Error,No Error
+135906,Name,Name
+135908,No Error,No Error
+135934,Logic,Logic
+135945,No Error,No Error
+135952,Logic,Logic
+135961,Logic,Logic
+135968,No Error,No Error
+135976,Key,Key
+136024,No Error,No Error
+136027,Logic,Logic
+136049,Syntax,Syntax
+136053,Logic,No Error
+136057,Logic,Logic
+136068,Logic,Logic
+136085,Name,Name
+136115,Syntax,Syntax
+136135,No Error,No Error
+136185,Logic,Logic
+136221,No Error,No Error
+136222,Name,Name
+136231,No Error,No Error
+136240,Logic,Logic
+136258,Logic,Logic
+136260,Logic,Logic
+136293,No Error,No Error
+136295,Logic,Logic
+136299,Logic,Logic
+136303,No Error,No Error
+136357,No Error,No Error
+136362,Logic,Logic
+136391,Type,Type
+136412,Logic,Logic
+136415,No Error,No Error
+136447,Name,Name
+136471,Logic,Logic
+136484,No Error,No Error
+136488,Logic,Logic
+136532,Logic,Logic
+136542,Logic,Logic
+136559,No Error,No Error
+136571,Logic,Logic
+136572,Logic,Logic
+136573,No Error,No Error
+136593,No Error,No Error
+136595,No Error,No Error
+136598,Syntax,Syntax
+136609,Logic,Logic
+136647,Logic,No Error
+136673,Key,Key
+136706,Logic,Logic
+136743,No Error,No Error
+136745,Logic,Logic
+136746,Logic,Logic
+136762,Logic,Logic
+136764,Syntax,Syntax
+136776,No Error,No Error
+136778,Indentation,Indentation
+136805,Name,Name
+136823,Type,Type
+136831,No Error,No Error
+136841,Name,Name
+136847,Syntax,Syntax
+136878,Logic,Logic
+136890,Name,Name
+136892,No Error,No Error
+136893,Logic,Logic
+136907,No Error,No Error
+136925,Key,Key
+136936,Logic,Logic
+136937,Syntax,Syntax
+136949,No Error,No Error
+136950,Logic,Logic
+136953,Syntax,Syntax
+136954,Logic,Logic
+136979,Key,Key
+136980,Tab,Tab
+136981,Logic,Logic
+136992,Logic,Logic
+137037,Syntax,Syntax
+137043,Logic,No Error
+137060,Name,Name
+137065,Key,Key
+137072,No Error,No Error
+137075,Name,Name
+137088,Other,Other
+137096,Syntax,Syntax
+137108,Logic,Logic
+137124,Syntax,Syntax
+137128,Syntax,Syntax
+137172,Type,Type
+137177,No Error,No Error
+137204,No Error,Logic
+137209,Syntax,Syntax
+137210,Logic,Logic
+137218,Indentation,Indentation
+137231,Index,Index
+137244,Name,Name
+137258,Logic,Logic
+137269,No Error,No Error
+137275,No Error,No Error
+137280,No Error,No Error
+137285,No Error,No Error
+137288,Value,Value
+137306,Key,Key
+137309,Logic,Logic
+137347,No Error,No Error
+137359,Logic,Logic
+137369,Logic,Logic
+137371,Name,Name
+137426,Logic,Logic
+137427,Logic,Logic
+137446,No Error,No Error
+137457,Key,Key
+137466,Logic,Logic
+137493,Logic,Logic
+137511,No Error,No Error
+137523,UnboundLocal,UnboundLocal
+137524,Logic,Logic
+137534,No Error,No Error
+137535,Name,Name
+137547,No Error,No Error
+137553,Logic,Logic
+137554,UnboundLocal,UnboundLocal
+137575,Indentation,Indentation
+137577,No Error,No Error
+137595,Logic,Logic
+137598,No Error,No Error
+137618,No Error,No Error
+137619,No Error,No Error
+137626,Logic,Logic
+137637,Logic,Logic
+137639,No Error,No Error
+137660,Logic,Logic
+137668,Logic,Logic
+137691,No Error,No Error
+137694,Logic,Logic
+137697,Logic,Logic
+137714,Logic,Logic
+137715,No Error,No Error
+137731,Name,Name
+137732,Logic,Logic
+137754,No Error,No Error
+137768,No Error,No Error
+137774,Syntax,Syntax
+137792,No Error,No Error
+137795,Logic,Logic
+137809,No Error,No Error
+137810,No Error,No Error
+137820,No Error,No Error
+137823,EOF,EOF
+137858,No Error,No Error
+137881,Type,Logic
+137890,Logic,Logic
+137924,Logic,Logic
+137925,No Error,No Error
+137930,Logic,Logic
+137943,No Error,No Error
+137949,Name,Name
+137957,No Error,No Error
+137960,Logic,Logic
+137981,Type,Type
+138032,Logic,Logic
+138054,Syntax,Syntax
+138085,Logic,Logic
+138091,Logic,Logic
+138094,No Error,No Error
+138127,Logic,Type
+138139,No Error,No Error
+138159,No Error,No Error
+138175,No Error,No Error
+138187,No Error,No Error
+138189,Syntax,Syntax
+138193,No Error,No Error
+138213,Logic,Logic
+138223,No Error,No Error
+138225,No Error,No Error
+138234,Logic,Logic
+138249,No Error,No Error
+138256,No Error,No Error
+138271,Logic,No Error
+138273,No Error,No Error
+138289,Logic,Logic
+138318,Type,Type
+138325,No Error,No Error
+138326,Syntax,Syntax
+138329,No Error,No Error
+138335,Logic,Logic
+138351,Syntax,Syntax
+138360,Syntax,Syntax
+138363,No Error,No Error
+138381,Logic,Logic
+138395,Recursion,Recursion
+138399,No Error,No Error
+138408,No Error,No Error
+138417,Syntax,Syntax
+138425,Logic,Logic
+138430,Logic,Logic
+138442,Syntax,Syntax
+138448,Logic,Logic
+138468,No Error,No Error
+138510,Name,Name
+138529,Logic,No Error
+138539,Logic,Logic
+138545,Syntax,Syntax
+138577,No Error,No Error
+138578,No Error,No Error
+138592,Logic,Logic
+138593,Logic,Logic
+138640,Logic,Logic
+138645,Syntax,Syntax
+138706,No Error,No Error
+138723,Syntax,Syntax
+138727,Logic,Logic
+138742,No Error,No Error
+138743,Logic,Logic
+138745,Name,Name
+138764,No Error,No Error
+138795,Logic,Logic
+138801,Syntax,Syntax
+138823,No Error,No Error
+138829,Logic,Logic
+138832,Logic,Logic
+138839,Syntax,Syntax
+138856,No Error,No Error
+138865,No Error,No Error
+138867,Logic,Logic
+138868,No Error,No Error
+138869,No Error,No Error
+138886,No Error,No Error
+138906,Key,Key
+138928,Name,Name
+138946,Logic,Logic
+138954,Syntax,Syntax
+138962,No Error,No Error
+138966,Logic,Logic
+138971,Logic,Logic
+138978,No Error,No Error
+138988,No Error,No Error
+138994,No Error,No Error
+139007,Syntax,Syntax
+139012,Logic,Logic
+139013,No Error,No Error
+139030,No Error,No Error
+139035,No Error,Logic
+139066,Syntax,Syntax
+139067,Logic,Logic
+139099,Logic,Logic
+139100,No Error,No Error
+139107,No Error,No Error
+139110,No Error,No Error
+139122,Logic,Logic
+139123,Syntax,Syntax
+139133,Type,Type
+139137,Key,Key
+139153,Indentation,Indentation
+139168,Syntax,Syntax
+139178,Logic,Logic
+139183,Logic,Logic
+139275,Logic,Logic
+139286,Logic,Logic
+139288,Recursion,Recursion
+139303,No Error,No Error
+139315,No Error,No Error
+139323,No Error,No Error
+139339,Syntax,Syntax
+139352,No Error,No Error
+139394,No Error,No Error
+139397,Type,Type
+139406,Syntax,Syntax
+139414,No Error,No Error
+139462,Syntax,Syntax
+139464,No Error,No Error
+139470,Syntax,Syntax
+139484,Logic,Logic
+139509,Logic,Logic
+139525,No Error,No Error
+139526,No Error,No Error
+139553,Syntax,Syntax
+139555,Logic,Logic
+139577,Logic,Logic
+139601,EOF,EOF
+139624,Syntax,Syntax
+139628,No Error,No Error
+139641,Indentation,Indentation
+139645,No Error,No Error
+139659,Logic,Logic
+139675,Logic,Logic
+139692,Logic,Logic
+139702,Logic,Logic
+139704,Name,Name
+139709,Logic,Logic
+139722,Syntax,Syntax
+139749,No Error,No Error
+139762,No Error,No Error
+139769,UnboundLocal,UnboundLocal
+139771,Indentation,Indentation
+139773,Logic,Logic
+139774,Name,Name
+139792,Indentation,Syntax
+139793,Other,Other
+139794,Logic,Logic
+139800,Name,Name
+139811,Syntax,Syntax
+139820,Name,Name
+139823,Name,Name
+139831,No Error,No Error
+139832,No Error,No Error
+139835,No Error,No Error
+139837,No Error,No Error
+139843,No Error,No Error
+139847,Logic,Logic
+139855,No Error,No Error
+139857,No Error,No Error
+139871,No Error,No Error
+139880,Syntax,Syntax
+139884,Key,Key
+139885,No Error,No Error
+139893,No Error,No Error
+139899,No Error,No Error
+139909,Syntax,Syntax
+139912,Recursion,Recursion
+139922,Logic,Logic
+139924,Logic,Logic
+139933,Indentation,Indentation
+139957,Logic,Logic
+139971,Logic,Logic
+139983,Syntax,Syntax
+139987,No Error,No Error
+139988,Syntax,Syntax
+140007,Logic,Logic
+140008,Syntax,Syntax
+140043,Indentation,Indentation
+140044,Logic,Logic
+140047,Type,Type
+140050,No Error,No Error
+140056,Logic,Syntax
+140063,Syntax,Syntax
+140085,Logic,Logic
+140094,No Error,No Error
+140106,No Error,No Error
+140117,No Error,No Error
+140119,Logic,Logic
+140142,Logic,Logic
+140150,Logic,Logic
+140152,No Error,No Error
+140157,No Error,No Error
+140160,Syntax,Syntax
+140175,Other,Other
+140178,Logic,Logic
+140202,No Error,No Error
+140207,Logic,Logic
+140210,No Error,No Error
+140212,No Error,No Error
+140218,Name,Name
+140226,Logic,No Error
+140241,No Error,No Error
+140252,No Error,No Error
+140258,No Error,No Error
+140274,Key,Key
+140277,No Error,No Error
+140281,No Error,No Error
+140305,Name,Name
+140323,Type,Type
+140325,Logic,Logic
+140347,No Error,No Error
+140360,Syntax,Syntax
+140372,Syntax,Syntax
+140384,Logic,No Error
+140387,No Error,No Error
+140392,Logic,Logic
+140404,No Error,No Error
+140411,Syntax,Syntax
+140430,No Error,No Error
+140496,No Error,No Error
+140537,No Error,No Error
+140553,Logic,Logic
+140557,Indentation,Indentation
+140575,Logic,Logic
+140589,Logic,Logic
+140590,Logic,Logic
+140598,Type,Type
+140604,No Error,No Error
+140605,Logic,Logic
+140615,Logic,Logic
+140616,No Error,No Error
+140621,Logic,Logic
+140635,UnboundLocal,UnboundLocal
+140639,Logic,Logic
+140649,No Error,No Error
+140659,Logic,Logic
+140660,No Error,No Error
+140664,Logic,Logic
+140696,Logic,Logic
+140712,No Error,No Error
+140715,Logic,Logic
+140725,Logic,Logic
+140726,No Error,No Error
+140763,Logic,Logic
+140790,Logic,Logic
+140791,No Error,No Error
+140800,Logic,Type
+140810,Logic,Logic
+140812,Logic,Logic
+140817,Logic,Logic
+140825,No Error,No Error
+140826,No Error,No Error
+140861,Key,Key
+140866,No Error,No Error
+140880,No Error,No Error
+140907,Name,Name
+140908,No Error,No Error
+140913,No Error,No Error
+140914,No Error,No Error
+140951,Logic,Logic
+140954,Logic,Logic
+140957,No Error,No Error
+140985,Logic,Logic
+141003,Logic,Logic
+141018,Logic,Logic
+141020,Logic,Logic
+141022,Logic,Logic
+141023,Syntax,Syntax
+141025,Logic,Logic
+141030,No Error,No Error
+141033,Logic,Logic
+141034,UnboundLocal,UnboundLocal
+141039,No Error,No Error
+141041,Logic,Logic
+141057,No Error,No Error
+141063,Logic,Logic
+141071,Logic,Logic
+141086,No Error,No Error
+141094,Name,Name
+141100,Logic,Logic
+141121,Logic,Logic
+141137,Logic,Logic
+141151,Name,Name
+141164,No Error,No Error
+141173,No Error,No Error
+141181,Syntax,Syntax
+141201,No Error,No Error
+141203,Value,Value
+141209,EOF,EOF
+141215,No Error,No Error
+141230,Name,Name
+141243,Logic,Logic
+141266,Logic,Logic
+141292,Logic,No Error
+141299,No Error,No Error
+141331,EOF,EOF
+141340,No Error,No Error
+141359,Logic,Logic
+141360,No Error,No Error
+141386,No Error,No Error
+141396,No Error,No Error
+141425,Logic,Logic
+141426,No Error,No Error
+141439,No Error,No Error
+141440,No Error,No Error
+141446,No Error,No Error
+141464,Logic,Logic
+141471,Name,Name
+141508,Syntax,Syntax
+141518,Logic,Logic
+141543,No Error,No Error
+141548,No Error,No Error
+141558,Syntax,Syntax
+141561,No Error,No Error
+141563,UnboundLocal,UnboundLocal
+141586,No Error,No Error
+141595,No Error,No Error
+141615,Logic,Logic
+141648,Logic,Logic
+141664,Syntax,Syntax
+141666,Syntax,Syntax
+141675,Logic,Logic
+141676,No Error,No Error
+141682,No Error,No Error
+141689,No Error,No Error
+141731,No Error,No Error
+141754,Logic,Logic
+141759,Logic,Logic
+141779,Logic,Logic
+141789,Logic,Logic
+141827,Name,Name
+141831,No Error,No Error
+141841,Name,Name
+141851,No Error,No Error
+141855,Type,Type
+141903,No Error,No Error
+141922,No Error,No Error
+141925,UnboundLocal,UnboundLocal
+141928,Logic,Logic
+141962,No Error,No Error
+141967,No Error,No Error
+141969,No Error,No Error
+141982,No Error,No Error
+142006,Type,Type
+142071,No Error,No Error
+142100,Type,Type
+142162,UnboundLocal,UnboundLocal
+142173,No Error,No Error
+142213,Syntax,Syntax
+142231,Logic,No Error
+142236,Type,Type
+142239,Syntax,Syntax
+142240,Syntax,Syntax
+142246,Syntax,Syntax
+142248,No Error,No Error
+142286,No Error,No Error
+142300,Value,Type
+142311,Indentation,Indentation
+142342,No Error,No Error
+142343,Logic,Logic
+142345,Syntax,Syntax
+142352,Logic,Logic
+142354,Logic,Logic
+142363,No Error,No Error
+142367,Name,Name
+142373,Syntax,Syntax
+142380,Logic,Logic
+142416,Syntax,Syntax
+142417,Logic,Logic
+142425,Logic,Logic
+142436,Syntax,Syntax
+142455,Indentation,Indentation
+142477,No Error,No Error
+142501,Key,Key
+142511,No Error,No Error
+142518,Logic,Logic
+142521,Syntax,Syntax
+142541,Type,Type
+142542,Logic,Logic
+142599,Logic,Logic
+142604,No Error,No Error
+142605,No Error,No Error
+142609,Logic,Logic
+142635,No Error,No Error
+142675,No Error,No Error
+142698,Type,Type
+142730,Type,Type
+142739,No Error,No Error
+142746,Type,Type
+142748,Logic,Logic
+142750,Type,Type
+142775,Name,Name
+142776,Logic,Logic
+142779,Logic,Logic
+142782,Logic,Logic
+142821,Logic,Logic
+142833,Recursion,Other
+142834,Logic,Logic
+142840,No Error,No Error
+142844,Logic,Logic
+142867,No Error,No Error
+142881,Logic,Logic
+142886,Logic,Logic
+142901,Index,Index
+142911,UnboundLocal,UnboundLocal
+142927,Logic,Logic
+142969,Logic,Logic
+142996,No Error,No Error
+143014,Key,Key
+143019,Logic,Logic
+143026,Logic,Logic
+143037,Logic,Logic
+143043,No Error,No Error
+143078,Key,Key
+143120,No Error,No Error
+143124,Logic,Logic
+143145,UnboundLocal,UnboundLocal
+143147,Logic,Logic
+143155,Syntax,Syntax
+143164,Logic,Logic
+143181,Logic,Logic
+143184,Logic,Logic
+143197,No Error,No Error
+143200,UnboundLocal,UnboundLocal
+143201,Syntax,Syntax
+143204,Syntax,Syntax
+143210,Logic,Logic
+143214,No Error,No Error
+143217,Type,Type
+143220,Logic,Logic
+143221,No Error,No Error
+143255,Logic,Logic
+143279,Syntax,Syntax
+143299,Name,Name
+143303,No Error,No Error
+143318,No Error,No Error
+143337,Logic,Logic
+143347,Name,Name
+143362,Syntax,Syntax
+143419,No Error,No Error
+143440,Logic,Logic
+143443,Syntax,Syntax
+143445,Syntax,Syntax
+143452,No Error,No Error
+143492,No Error,No Error
+143497,Logic,Logic
+143499,No Error,Logic
+143584,Syntax,Syntax
+143602,Logic,Logic
+143605,Logic,Logic
+143624,No Error,No Error
+143631,No Error,No Error
+143637,Logic,Logic
+143640,No Error,No Error
+143643,Name,Name
+143645,No Error,No Error
+143649,Logic,Logic
+143652,UnboundLocal,UnboundLocal
+143656,Logic,Logic
+143659,No Error,No Error
+143663,No Error,No Error
+143672,No Error,No Error
+143693,Name,Name
+143716,No Error,No Error
+143726,No Error,No Error
+143728,Syntax,Syntax
+143742,Syntax,Syntax
+143745,No Error,No Error
+143753,Logic,Logic
+143778,Syntax,Syntax
+143809,No Error,No Error
+143830,Syntax,Syntax
+143841,Name,Name
+143852,Logic,Logic
+143881,Name,Name
+143888,Name,Name
+143910,Syntax,Syntax
+143913,Syntax,Syntax
+143947,Logic,Logic
+143950,No Error,No Error
+143959,Indentation,Indentation
+143974,Syntax,Syntax
+143991,No Error,No Error
+143993,No Error,No Error
+144005,UnboundLocal,UnboundLocal
+144012,Logic,Logic
+144015,No Error,No Error
+144018,Logic,Logic
+144024,Logic,Logic
+144043,Key,Key
+144046,Syntax,Syntax
+144051,Logic,Logic
+144060,No Error,No Error
+144067,No Error,No Error
+144072,Logic,Logic
+144074,No Error,No Error
+144079,No Error,No Error
+144113,No Error,No Error
+144128,Syntax,Syntax
+144135,Logic,Logic
+144136,No Error,No Error
+144151,No Error,No Error
+144158,No Error,No Error
+144162,Logic,Logic
+144173,Logic,Logic
+144191,Value,Value
+144206,No Error,No Error
+144231,No Error,No Error
+144236,Logic,Type
+144239,No Error,No Error
+144261,Logic,Logic
+144263,Logic,Logic
+144266,Name,Name
+144279,Key,Key
+144284,Logic,Logic
+144298,No Error,No Error
+144315,No Error,No Error
+144338,Logic,Logic
+144350,Logic,Logic
+144359,Indentation,Indentation
+144361,No Error,Logic
+144365,Logic,Logic
+144374,Logic,Logic
+144383,Syntax,Syntax
+144397,Logic,Logic
+144398,Logic,Logic
+144406,No Error,No Error
+144409,No Error,No Error
+144417,Value,Value
+144426,Syntax,Syntax
+144432,No Error,No Error
+144436,Indentation,Indentation
+144458,Logic,Logic
+144460,Syntax,Syntax
+144522,No Error,No Error
+144524,Other,Other
+144534,No Error,No Error
+144565,Syntax,Syntax
+144620,Name,Name
+144669,No Error,No Error
+144672,Logic,Logic
+144709,No Error,No Error
+144711,Logic,Logic
+144719,Logic,Logic
+144744,Logic,Logic
+144814,Logic,Logic
+144819,Syntax,Syntax
+144820,Logic,Logic
+144830,No Error,No Error
+144833,No Error,No Error
+144866,Syntax,Syntax
+144897,No Error,Syntax
+144914,Logic,Logic
+144931,Syntax,Syntax
+144963,Logic,Logic
+144966,Logic,Logic
+144988,Logic,Logic
+144993,Logic,Logic
+145001,Logic,Logic
+145013,Indentation,Indentation
+145014,No Error,No Error
+145052,Syntax,Syntax
+145077,No Error,No Error
+145078,UnboundLocal,UnboundLocal
+145080,Recursion,Recursion
+145108,Syntax,Syntax
+145116,Syntax,Syntax
+145127,Logic,Logic
+145130,No Error,No Error
+145148,Logic,Logic
+145166,Indentation,Indentation
+145183,Value,Value
+145208,Recursion,Recursion
+145213,Logic,Logic
+145216,Syntax,Syntax
+145222,Type,Type
+145223,Name,Name
+145232,Logic,Logic
+145244,Logic,Logic
+145245,Syntax,Syntax
+145250,UnboundLocal,UnboundLocal
+145276,No Error,No Error
+145285,Logic,Logic
+145287,Type,Type
+145289,No Error,No Error
+145299,EOF,EOF
+145304,Logic,Logic
+145307,No Error,No Error
+145309,Value,Value
+145315,Logic,Logic
+145316,No Error,No Error
+145325,Logic,Logic
+145332,Syntax,Syntax
+145337,Syntax,Syntax
+145345,Logic,Logic
+145361,Logic,Logic
+145363,No Error,No Error
+145370,Logic,Logic
+145371,Index,Index
+145376,Syntax,Syntax
+145384,UnboundLocal,UnboundLocal
+145391,Logic,Logic
+145398,Logic,Logic
+145405,Logic,Logic
+145425,No Error,No Error
+145426,No Error,No Error
+145438,Indentation,Indentation
+145443,No Error,No Error
+145445,Logic,Logic
+145479,Syntax,Syntax
+145487,Syntax,Syntax
+145503,Logic,Logic
+145514,Logic,Logic
+145520,Logic,Logic
+145526,Logic,Logic
+145538,No Error,No Error
+145548,Key,Key
+145552,Logic,Logic
+145565,Logic,Logic
+145576,Logic,Logic
+145590,Syntax,Syntax
+145597,Logic,Logic
+145606,Name,Name
+145627,Name,Name
+145632,Logic,Logic
+145637,Key,Key
+145646,No Error,No Error
+145671,No Error,No Error
+145677,Logic,Logic
+145686,Syntax,Syntax
+145702,Name,Name
+145707,Logic,Logic
+145711,Syntax,Syntax
+145738,Syntax,Syntax
+145747,No Error,No Error
+145755,Logic,Logic
+145759,No Error,No Error
+145766,No Error,No Error
+145771,Name,Logic
+145794,No Error,No Error
+145796,Type,Type
+145799,No Error,No Error
+145805,Logic,Logic
+145813,Logic,Logic
+145817,No Error,No Error
+145834,Indentation,Indentation
+145840,Logic,Logic
+145844,Logic,Logic
+145850,No Error,No Error
+145862,Type,Type
+145866,No Error,No Error
+145867,No Error,No Error
+145884,Recursion,Recursion
+145889,No Error,No Error
+145906,Syntax,Syntax
+145919,Logic,Logic
+145944,No Error,No Error
+145948,No Error,No Error
+145956,Logic,Logic
+145958,Syntax,Syntax
+145966,No Error,No Error
+145980,Key,Key
+145985,Logic,Logic
+145992,Logic,Logic
+146010,Syntax,Syntax
+146034,No Error,No Error
+146067,Logic,Logic
+146077,Indentation,Indentation
+146089,No Error,No Error
+146091,No Error,No Error
+146103,No Error,No Error
+146107,Logic,Logic
+146113,Logic,Logic
+146160,Syntax,Syntax
+146164,Logic,Logic
+146176,No Error,No Error
+146183,Syntax,Syntax
+146253,Logic,Logic
+146280,Logic,No Error
+146290,Type,Type
+146301,Type,Type
+146310,No Error,No Error
+146317,Name,Name
+146323,No Error,No Error
+146326,UnboundLocal,UnboundLocal
+146343,Logic,Logic
+146357,Logic,Logic
+146358,No Error,No Error
+146365,Logic,Logic
+146404,Logic,No Error
+146409,Logic,Logic
+146413,No Error,No Error
+146415,Logic,Logic
+146425,Logic,Logic
+146435,Syntax,Syntax
+146450,Logic,Logic
+146456,Logic,Logic
+146478,Name,Name
+146481,Logic,Logic
+146483,Logic,Logic
+146487,Logic,Logic
+146521,No Error,No Error
+146532,Value,Value
+146534,No Error,No Error
+146564,Logic,Logic
+146607,Logic,Logic
+146609,No Error,No Error
+146614,Logic,Logic
+146619,Name,Name
+146634,No Error,No Error
+146650,Logic,Logic
+146665,Logic,Logic
+146672,Index,Index
+146691,No Error,No Error
+146700,Logic,Logic
+146703,UnboundLocal,UnboundLocal
+146742,Logic,Logic
+146751,Logic,Logic
+146754,No Error,No Error
+146769,Syntax,Syntax
+146774,Logic,Logic
+146785,Logic,Logic
+146797,Key,Key
+146799,No Error,No Error
+146803,Name,Name
+146805,Name,Name
+146823,No Error,No Error
+146901,No Error,No Error
+146904,Logic,Logic
+146931,No Error,No Error
+146937,Syntax,Syntax
+146960,Logic,Logic
+146988,Logic,Logic
+146990,Logic,Logic
+146994,Syntax,Syntax
+147005,Key,Key
+147019,No Error,No Error
+147031,Logic,Logic
+147043,Recursion,Recursion
+147046,Syntax,Syntax
+147047,Syntax,Syntax
+147054,No Error,No Error
+147084,Syntax,Syntax
+147087,Logic,Logic
+147103,No Error,No Error
+147104,No Error,No Error
+147111,Logic,Logic
+147113,Logic,Logic
+147117,No Error,No Error
+147131,Logic,Logic
+147138,Logic,Logic
+147166,No Error,No Error
+147172,Syntax,Syntax
+147184,Logic,Logic
+147193,Indentation,Indentation
+147237,Logic,Logic
+147246,Logic,Logic
+147257,Logic,Logic
+147268,Logic,Logic
+147270,Syntax,Syntax
+147272,No Error,No Error
+147304,Logic,Logic
+147308,Name,Name
+147327,No Error,No Error
+147328,Logic,Logic
+147356,Logic,Logic
+147361,Logic,Logic
+147376,UnboundLocal,UnboundLocal
+147395,Syntax,Syntax
+147399,No Error,No Error
+147401,No Error,No Error
+147424,Logic,Logic
+147450,Syntax,Syntax
+147464,No Error,No Error
+147478,Index,Index
+147481,Logic,Logic
+147514,Syntax,Syntax
+147523,Type,Type
+147536,No Error,No Error
+147555,Syntax,Syntax
+147566,Logic,Logic
+147608,Name,Name
+147621,Logic,Logic
+147632,Logic,Logic
+147636,Logic,Logic
+147649,Logic,Logic
+147661,Indentation,Indentation
+147679,Tab,Tab
+147701,Logic,Logic
+147706,Indentation,Indentation
+147711,No Error,No Error
+147712,No Error,No Error
+147762,Logic,Logic
+147768,Syntax,Syntax
+147796,No Error,No Error
+147814,Logic,Logic
+147819,No Error,No Error
+147837,No Error,Logic
+147904,Name,Name
+147909,Name,Name
+147926,Type,Type
+147938,Name,Name
+147980,Logic,Logic
+147983,Type,Type
+148028,No Error,No Error
+148033,Logic,Logic
+148035,Logic,Logic
+148054,Syntax,Syntax
+148125,Name,Name
+148126,Logic,Logic
+148184,No Error,No Error
+148196,Indentation,Indentation
+148227,Logic,Logic
+148234,Indentation,Indentation
+148251,Logic,Logic
+148253,Logic,Logic
+148285,Logic,Logic
+148299,Type,Type
+148312,Logic,Logic
+148330,Logic,Logic
+148338,No Error,No Error
+148359,Type,Type
+148378,UnboundLocal,UnboundLocal
+148407,Syntax,Syntax
+148410,No Error,No Error
+148414,No Error,No Error
+148426,Logic,Logic
+148444,Logic,Logic
+148467,No Error,No Error
+148469,Syntax,Syntax
+148491,No Error,No Error
+148525,No Error,No Error
+148526,Logic,Logic
+148543,Logic,Logic
+148546,Logic,Logic
+148565,No Error,No Error
+148566,No Error,No Error
+148569,Syntax,Syntax
+148573,Key,Key
+148579,No Error,No Error
+148594,Logic,No Error
+148606,Type,Type
+148621,Logic,Logic
+148625,Logic,Logic
+148632,Logic,Logic
+148655,Logic,Logic
+148661,Logic,Logic
+148670,Logic,Logic
+148679,Logic,Logic
+148684,Logic,Logic
+148687,No Error,No Error
+148688,Logic,Logic
+148715,Logic,Logic
+148732,Logic,Logic
+148734,No Error,No Error
+148738,No Error,No Error
+148742,No Error,No Error
+148760,Logic,Logic
+148772,Logic,Logic
+148790,No Error,No Error
+148799,UnboundLocal,UnboundLocal
+148822,No Error,No Error
+148855,Logic,Logic
+148860,No Error,No Error
+148862,Logic,Logic
+148886,No Error,No Error
+148892,Syntax,Syntax
+148896,No Error,No Error
+148921,Logic,Logic
+148963,No Error,No Error
+148969,No Error,No Error
+148978,Logic,Logic
+149035,Logic,Logic
+149040,Logic,Logic
+149041,Syntax,Syntax
+149062,Key,Key
+149065,No Error,No Error
+149084,Logic,Logic
+149089,Logic,Logic
+149091,Logic,Logic
+149096,Other,Recursion
+149117,Logic,Logic
+149142,No Error,No Error
+149154,Key,Key
+149156,Syntax,Syntax
+149170,Logic,Logic
+149177,UnboundLocal,UnboundLocal
+149180,Syntax,Syntax
+149187,No Error,No Error
+149206,Syntax,Syntax
+149234,No Error,No Error
+149237,No Error,No Error
+149243,Logic,Logic
+149244,No Error,No Error
+149272,No Error,No Error
+149286,Name,Name
+149289,Name,Name
+149295,Syntax,Syntax
+149298,Logic,Logic
+149299,No Error,No Error
+149301,Logic,Logic
+149346,Logic,Logic
+149369,Name,Name
+149378,Syntax,Syntax
+149379,No Error,No Error
+149410,No Error,No Error
+149414,Logic,Logic
+149420,Logic,Logic
+149454,Syntax,Syntax
+149466,No Error,No Error
+149471,Logic,Logic
+149475,Logic,Logic
+149496,Logic,Logic
+149502,Logic,Index
+149513,No Error,No Error
+149514,Syntax,Syntax
+149550,Syntax,Syntax
+149586,Syntax,Syntax
+149593,Syntax,Syntax
+149595,No Error,No Error
+149606,Name,Name
+149635,No Error,No Error
+149674,No Error,No Error
+149684,No Error,No Error
+149706,No Error,No Error
+149710,Syntax,Syntax
+149735,Logic,Logic
+149763,Logic,Logic
+149764,No Error,No Error
+149775,No Error,No Error
+149787,Logic,Logic
+149789,No Error,No Error
+149806,Name,Name
+149822,Logic,Logic
+149835,Logic,Logic
+149844,Logic,Logic
+149847,Logic,Logic
+149853,Syntax,Syntax
+149858,No Error,No Error
+149862,Logic,Logic
+149882,No Error,No Error
+149889,Logic,Logic
+149896,Logic,Logic
+149907,No Error,No Error
+149915,Logic,Logic
+149944,Logic,Logic
+149954,Logic,Logic
+149970,No Error,Logic
+149976,Logic,Logic
+149984,EOF,Other
+150017,Name,Name
+150024,Key,Key
+150028,No Error,No Error
+150031,No Error,No Error
+150033,No Error,No Error
+150050,Logic,Logic
+150059,No Error,No Error
+150071,No Error,No Error
+150082,Logic,Logic
+150086,No Error,No Error
+150094,No Error,No Error
+150097,No Error,No Error
+150101,No Error,No Error
+150105,No Error,No Error
+150112,EOF,EOF
+150122,Logic,Logic
+150159,Logic,Logic
+150200,Syntax,Syntax
+150203,No Error,No Error
+150217,No Error,Logic
+150239,Logic,Logic
+150257,Type,Type
+150328,Logic,Logic
+150355,Type,Type
+150369,Logic,Logic
+150371,No Error,No Error
+150386,No Error,No Error
+150398,No Error,No Error
+150402,Indentation,Indentation
+150412,No Error,No Error
+150421,No Error,No Error
+150424,Logic,Logic
+150425,Syntax,Syntax
+150470,Type,Type
+150484,No Error,No Error
+150518,Logic,Logic
+150537,Logic,Logic
+150540,No Error,No Error
+150546,Name,Name
+150547,Logic,Logic
+150559,Logic,Logic
+150565,Logic,Logic
+150580,Logic,Logic
+150594,No Error,No Error
+150607,No Error,No Error
+150611,Logic,Logic
+150614,No Error,No Error
+150630,No Error,No Error
+150641,No Error,No Error
+150645,Logic,Logic
+150648,No Error,No Error
+150728,Name,Name
+150733,Logic,Logic
+150738,Name,Name
+150748,Type,Type
+150754,Syntax,Syntax
+150783,Type,Type
+150794,Syntax,Syntax
+150802,No Error,No Error
+150810,Key,Key
+150826,Logic,Logic
+150864,No Error,No Error
+150873,No Error,No Error
+150877,No Error,No Error
+150882,Indentation,Indentation
+150923,No Error,No Error
+150924,Type,Type
+150926,Syntax,Syntax
+150930,Logic,Logic
+150942,Logic,Logic
+150986,No Error,No Error
+150987,No Error,No Error
+151015,No Error,No Error
+151019,No Error,No Error
+151046,Syntax,Syntax
+151054,Name,Name
+151072,EOF,EOF
+151073,No Error,No Error
+151088,No Error,No Error
+151098,Type,Type
+151108,No Error,No Error
+151118,No Error,No Error
+151133,No Error,No Error
+151143,No Error,Logic
+151147,Logic,Logic
+151157,Index,Index
+151167,No Error,No Error
+151195,Logic,Logic
+151199,No Error,No Error
+151201,No Error,No Error
+151211,No Error,No Error
+151232,No Error,No Error
+151252,No Error,No Error
+151256,Logic,Logic
+151269,Syntax,Syntax
+151279,Logic,Logic
+151305,Logic,Logic
+151341,Type,Type
+151368,Syntax,Syntax
+151386,No Error,No Error
+151407,Syntax,Syntax
+151408,Logic,Logic
+151442,Logic,Logic
+151486,Type,Type
+151511,Index,Index
+151516,Type,Type
+151530,No Error,No Error
+151568,No Error,No Error
+151572,UnboundLocal,UnboundLocal
+151581,Indentation,Indentation
+151584,Logic,Logic
+151596,Syntax,Syntax
+151649,No Error,No Error
+151671,Logic,Logic
+151688,No Error,No Error
+151745,Syntax,Syntax
+151769,Logic,Logic
+151796,Logic,Logic
+151810,No Error,No Error
+151816,No Error,No Error
+151817,No Error,Logic
+151829,Logic,Logic
+151854,Logic,Logic
+151858,Value,Value
+151866,No Error,No Error
+151877,Logic,Logic
+151888,No Error,No Error
+151920,Syntax,Syntax
+151943,Name,Name
+151945,No Error,No Error
+151979,No Error,No Error
+151984,No Error,No Error
+151999,Type,Logic
+152006,No Error,No Error
+152009,No Error,No Error
+152018,No Error,No Error
+152043,No Error,No Error
+152049,Indentation,Indentation
+152061,No Error,No Error
+152063,No Error,No Error
+152066,Logic,Logic
+152076,Logic,Logic
+152079,No Error,No Error
+152086,No Error,No Error
+152092,Type,Type
+152098,Logic,Logic
+152099,UnboundLocal,UnboundLocal
+152105,Logic,Logic
+152106,Logic,Logic
+152109,No Error,No Error
+152133,EOF,EOF
+152137,No Error,No Error
+152155,Type,Type
+152163,UnboundLocal,UnboundLocal
+152169,Syntax,Syntax
+152175,Other,Other
+152182,Logic,Logic
+152187,Logic,Logic
+152189,No Error,No Error
+152220,No Error,No Error
+152238,No Error,No Error
+152270,Syntax,Syntax
+152273,Logic,Logic
+152299,Logic,Logic
+152320,No Error,No Error
+152328,Logic,Logic
+152335,Logic,Logic
+152342,No Error,No Error
+152345,Indentation,Indentation
+152346,Type,Type
+152375,Logic,Logic
+152386,Logic,Logic
+152391,Logic,Logic
+152404,No Error,No Error
+152416,Logic,Logic
+152418,No Error,No Error
+152422,Syntax,Syntax
+152458,Syntax,Syntax
+152510,No Error,No Error
+152530,Syntax,Syntax
+152532,Name,Name
+152545,No Error,No Error
+152595,UnboundLocal,UnboundLocal
+152599,Logic,Logic
+152622,No Error,No Error
+152632,No Error,No Error
+152635,Syntax,Syntax
+152640,No Error,No Error
+152641,Syntax,Syntax
+152647,Name,Name
+152649,Logic,Logic
+152671,Logic,Logic
+152728,Logic,Logic
+152763,Logic,Logic
+152783,Logic,Logic
+152789,Key,Key
+152797,Name,Name
+152801,Recursion,Recursion
+152836,No Error,No Error
+152839,Syntax,Syntax
+152864,Logic,Logic
+152872,Logic,Logic
+152874,Logic,Logic
+152894,No Error,No Error
+152928,No Error,No Error
+152950,Indentation,Indentation
+152962,No Error,No Error
+152976,Logic,Logic
+152984,Indentation,Indentation
+153006,Logic,Logic
+153011,Logic,Logic
+153012,Syntax,Syntax
+153028,Recursion,Recursion
+153029,Type,Type
+153035,Logic,No Error
+153054,Logic,Logic
+153065,Type,Type
+153069,Logic,Logic
+153097,Name,Name
+153102,Logic,Logic
+153118,No Error,No Error
+153133,Logic,Logic
+153138,No Error,No Error
+153145,Logic,Logic
+153152,Syntax,Syntax
+153173,Other,Other
+153182,Logic,Logic
+153212,No Error,No Error
+153218,Logic,Logic
+153223,Syntax,Syntax
+153226,Logic,Logic
+153232,Logic,Logic
+153267,No Error,No Error
+153291,Logic,Logic
+153298,Logic,Logic
+153309,Logic,Logic
+153310,Logic,Logic
+153313,Syntax,Syntax
+153323,Syntax,Syntax
+153330,Logic,Logic
+153343,Syntax,Syntax
+153374,Recursion,Recursion
+153385,No Error,No Error
+153393,Indentation,Indentation
+153415,Logic,Logic
+153450,Syntax,Syntax
+153470,No Error,No Error
+153475,Logic,Logic
+153483,No Error,No Error
+153497,No Error,No Error
+153507,Name,Name
+153514,Indentation,Indentation
+153525,Indentation,Indentation
+153529,No Error,No Error
+153531,Indentation,Indentation
+153543,Syntax,Syntax
+153544,Logic,Logic
+153545,Indentation,Indentation
+153547,No Error,No Error
+153552,No Error,No Error
+153555,No Error,No Error
+153563,Syntax,Syntax
+153570,Logic,Logic
+153573,No Error,No Error
+153592,Logic,Logic
+153608,UnboundLocal,UnboundLocal
+153615,Type,Type
+153643,Logic,Logic
+153652,Logic,Logic
+153702,Syntax,Syntax
+153710,UnboundLocal,UnboundLocal
+153719,Logic,Logic
+153730,Name,Name
+153756,No Error,No Error
+153757,Logic,Logic
+153763,No Error,No Error
+153784,Logic,Logic
+153804,Indentation,Indentation
+153821,Value,Value
+153825,Logic,Logic
+153862,Logic,Logic
+153889,Logic,Logic
+153907,Logic,Logic
+153930,No Error,No Error
+153939,Name,Name
+153941,Syntax,Syntax
+153952,No Error,No Error
+153970,Index,Index
+153973,Logic,Logic
+153976,Logic,Logic
+153992,Logic,Logic
+153995,No Error,No Error
+154004,No Error,No Error
+154019,Name,Name
+154025,No Error,No Error
+154042,No Error,No Error
+154061,No Error,Logic
+154070,Logic,Logic
+154073,Name,Name
+154088,Logic,Logic
+154101,Index,Index
+154108,Logic,Logic
+154117,Logic,Logic
+154122,No Error,No Error
+154127,Syntax,Syntax
+154129,Syntax,Syntax
+154158,Logic,Logic
+154166,Logic,Logic
+154183,Syntax,Syntax
+154189,Logic,Logic
+154204,Name,Name
+154212,Logic,Logic
+154219,No Error,No Error
+154223,No Error,No Error
+154227,No Error,No Error
+154254,No Error,No Error
+154255,No Error,Logic
+154286,Name,Name
+154291,Syntax,Syntax
+154297,Logic,Logic
+154298,Logic,Logic
+154345,No Error,No Error
+154365,Name,Name
+154366,Syntax,Syntax
+154376,Type,Type
+154383,No Error,No Error
+154404,EOF,EOF
+154410,No Error,No Error
+154415,Syntax,Syntax
+154436,Other,Other
+154461,Logic,Logic
+154469,No Error,No Error
+154484,No Error,No Error
+154522,No Error,No Error
+154527,No Error,No Error
+154533,No Error,No Error
+154549,No Error,No Error
+154559,No Error,No Error
+154560,Index,Logic
+154599,No Error,Syntax
+154623,No Error,No Error
+154632,Logic,Logic
+154641,Logic,Logic
+154668,Syntax,Syntax
+154670,Logic,Logic
+154677,UnboundLocal,UnboundLocal
+154690,Syntax,Syntax
+154702,Logic,Logic
+154705,No Error,No Error
+154714,Logic,Logic
+154748,Index,Index
+154749,Logic,Logic
+154754,Type,Type
+154758,Name,Name
+154766,Syntax,Syntax
+154774,No Error,No Error
+154780,Logic,Logic
+154786,Logic,Logic
+154787,UnboundLocal,UnboundLocal
+154794,No Error,No Error
+154812,Key,Index
+154822,No Error,No Error
+154827,Logic,Logic
+154859,Syntax,Syntax
+154866,No Error,No Error
+154867,Logic,Logic
+154870,Type,Type
+154884,Logic,Logic
+154890,Name,Name
+154891,Logic,Logic
+154892,No Error,No Error
+154898,No Error,No Error
+154903,Type,Logic
+154926,Name,Name
+154930,Recursion,Recursion
+154955,Logic,Logic
+154956,Type,Type
+154957,Logic,Logic
+154958,Logic,Logic
+154973,Logic,Logic
+154979,Logic,Logic
+154990,Logic,Logic
+154996,No Error,No Error
+155000,No Error,No Error
+155003,Name,Name
+155015,Syntax,Syntax
+155047,No Error,No Error
+155048,No Error,No Error
+155049,No Error,No Error
+155113,No Error,No Error
+155126,No Error,No Error
+155131,Logic,Logic
+155135,No Error,No Error
+155144,Logic,Logic
+155158,Logic,Logic
+155161,Type,Type
+155176,Logic,Logic
+155188,No Error,No Error
+155194,Logic,Logic
+155206,Logic,Logic
+155220,Syntax,Syntax
+155231,Logic,Logic
+155238,Logic,Logic
+155241,Logic,Logic
+155243,Key,Key
+155244,Logic,Logic
+155258,Value,Value
+155260,Logic,Logic
+155263,No Error,No Error
+155264,Syntax,Syntax
+155272,No Error,No Error
+155283,No Error,No Error
+155295,No Error,No Error
+155297,No Error,No Error
+155299,Name,Name
+155304,Name,Name
+155314,Logic,Logic
+155330,No Error,No Error
+155333,Logic,Logic
+155336,Logic,Logic
+155341,Syntax,Syntax
+155343,Name,Name
+155362,Syntax,Syntax
+155371,Logic,Logic
+155383,No Error,No Error
+155393,Logic,Logic
+155401,Key,Key
+155412,Type,Type
+155441,Type,Type
+155454,Logic,Logic
+155481,Logic,Logic
+155490,UnboundLocal,UnboundLocal
+155501,Logic,Logic
+155502,Logic,Logic
+155506,No Error,Type
+155509,No Error,No Error
+155511,Logic,Logic
+155512,Logic,Logic
+155520,No Error,No Error
+155538,Key,Key
+155568,No Error,No Error
+155569,Syntax,Syntax
+155598,Syntax,Syntax
+155613,Logic,Logic
+155623,Logic,Logic
+155631,Syntax,Syntax
+155632,No Error,No Error
+155672,No Error,No Error
+155682,Logic,No Error
+155686,Logic,Logic
+155688,Type,Type
+155690,Logic,Logic
+155710,No Error,No Error
+155721,UnboundLocal,UnboundLocal
+155729,Name,Name
+155740,Syntax,Syntax
+155750,Syntax,Syntax
+155757,No Error,No Error
+155765,Logic,Logic
+155791,Logic,Logic
+155818,No Error,No Error
+155822,Name,Name
+155823,Name,Name
+155824,Logic,Logic
+155827,Logic,Logic
+155834,Logic,Logic
+155838,Syntax,Syntax
+155848,No Error,No Error
+155872,No Error,No Error
+155883,Name,Name
+155912,Logic,Logic
+155930,No Error,No Error
+155931,Name,Name
+155943,No Error,No Error
+155961,Logic,Logic
+155974,Syntax,Syntax
+155977,No Error,No Error
+155995,Logic,Logic
+156003,No Error,No Error
+156012,Name,Name
+156015,No Error,No Error
+156029,Logic,Logic
+156030,No Error,No Error
+156048,Syntax,Syntax
+156059,Other,Other
+156072,Logic,Logic
+156082,No Error,No Error
+156109,Syntax,Syntax
+156110,No Error,No Error
+156139,No Error,No Error
+156148,No Error,No Error
+156159,No Error,No Error
+156162,Logic,Logic
+156172,Logic,Logic
+156174,Logic,Logic
+156190,Logic,Logic
+156194,No Error,No Error
+156199,No Error,No Error
+156205,Syntax,Syntax
+156211,UnboundLocal,UnboundLocal
+156234,No Error,No Error
+156244,Logic,Logic
+156254,Logic,Logic
+156274,Logic,Logic
+156283,Type,Type
+156293,No Error,No Error
+156300,No Error,No Error
+156308,Logic,Logic
+156316,Name,Name
+156329,Type,Type
+156335,No Error,No Error
+156337,Logic,Logic
+156348,No Error,No Error
+156360,No Error,No Error
+156378,Logic,Logic
+156382,Logic,Logic
+156398,No Error,No Error
+156404,Logic,Logic
+156411,No Error,No Error
+156436,Type,Type
+156461,Logic,Logic
+156464,EOF,EOF
+156494,No Error,No Error
+156496,Name,Name
+156500,Logic,Logic
+156518,No Error,No Error
+156526,Logic,Logic
+156541,Key,Key
+156546,Key,Key
+156556,Logic,Logic
+156567,Logic,Logic
+156579,No Error,No Error
+156596,Indentation,Indentation
+156600,No Error,Logic
+156618,Logic,No Error
+156644,Other,Other
+156666,Logic,Logic
+156671,Logic,Logic
+156676,Type,Type
+156684,Syntax,Syntax
+156696,No Error,No Error
+156703,No Error,No Error
+156711,Logic,Logic
+156714,Logic,Logic
+156716,Recursion,Recursion
+156742,UnboundLocal,UnboundLocal
+156761,Syntax,Syntax
+156793,Logic,Logic
+156796,No Error,No Error
+156840,No Error,No Error
+156842,Name,Name
+156862,Indentation,Indentation
+156876,Logic,Logic
+156894,No Error,No Error
+156902,No Error,No Error
+156912,Name,Name
+156933,Other,Other
+156936,No Error,No Error
+156951,Other,Other
+156979,Logic,Logic
+156997,Logic,Logic
+157001,No Error,No Error
+157008,Key,Key
+157017,No Error,No Error
+157018,Type,Type
+157030,No Error,No Error
+157034,Logic,Logic
+157036,No Error,No Error
+157043,No Error,No Error
+157044,Logic,Logic
+157047,No Error,No Error
+157049,Logic,Logic
+157059,No Error,No Error
+157071,Syntax,Syntax
+157081,Logic,Logic
+157085,No Error,No Error
+157088,Logic,Logic
+157091,Indentation,Indentation
+157132,No Error,No Error
+157151,Logic,Logic
+157157,Logic,Logic
+157175,Logic,Logic
+157177,Logic,Logic
+157186,Syntax,Syntax
+157198,UnboundLocal,UnboundLocal
+157220,Logic,Logic
+157272,Logic,Logic
+157277,Logic,Logic
+157291,Logic,Logic
+157304,No Error,No Error
+157318,Syntax,Syntax
+157320,Name,Name
+157334,No Error,No Error
+157358,No Error,No Error
+157363,Syntax,Syntax
+157384,No Error,No Error
+157389,Indentation,Indentation
+157398,No Error,No Error
+157409,Syntax,Syntax
+157410,Logic,Logic
+157411,Logic,Logic
+157416,No Error,No Error
+157423,UnboundLocal,UnboundLocal
+157426,Type,Type
+157479,Logic,Logic
+157507,Name,Name
+157514,No Error,No Error
+157518,Syntax,Syntax
+157535,No Error,No Error
+157563,Logic,Logic
+157593,Indentation,Indentation
+157600,Syntax,Syntax
+157611,Logic,Logic
+157614,Key,Key
+157651,Logic,Logic
+157652,EOF,EOF
+157667,Key,Key
+157670,Logic,Logic
+157683,Logic,Logic
+157697,No Error,No Error
+157724,Key,Key
+157725,Syntax,Syntax
+157741,No Error,No Error
+157746,Syntax,Syntax
+157754,Logic,Logic
+157776,No Error,No Error
+157782,Key,Key
+157799,Logic,Logic
+157805,No Error,No Error
+157829,Logic,Logic
+157840,No Error,No Error
+157857,Logic,Logic
+157878,Logic,Logic
+157888,Syntax,Syntax
+157890,No Error,No Error
+157897,Logic,Logic
+157903,Syntax,Syntax
+157949,No Error,No Error
+157953,Logic,Logic
+157959,No Error,No Error
+158030,No Error,No Error
+158049,Type,Type
+158053,Syntax,Syntax
+158075,No Error,No Error
+158090,Type,Type
+158098,No Error,No Error
+158109,Logic,Logic
+158118,No Error,No Error
+158123,Logic,Logic
+158124,Logic,Logic
+158139,Logic,Logic
+158145,Syntax,Syntax
+158147,Logic,Logic
+158151,UnboundLocal,UnboundLocal
+158157,Logic,Logic
+158197,Index,Index
+158228,Logic,Logic
+158233,Logic,Logic
+158266,No Error,No Error
+158276,Syntax,Syntax
+158302,Syntax,Syntax
+158304,Logic,Logic
+158313,Logic,Logic
+158327,Logic,Logic
+158343,Logic,Logic
+158351,Indentation,Indentation
+158355,Syntax,Syntax
+158364,No Error,No Error
+158369,Syntax,Syntax
+158373,Logic,Logic
+158410,Logic,Logic
+158447,UnboundLocal,UnboundLocal
+158459,Logic,Logic
+158469,No Error,No Error
+158482,UnboundLocal,UnboundLocal
+158493,No Error,No Error
+158503,No Error,No Error
+158510,No Error,No Error
+158519,Syntax,Syntax
+158570,No Error,No Error
+158597,Logic,Logic
+158605,No Error,No Error
+158609,Syntax,Syntax
+158651,Logic,Logic
+158653,Logic,Logic
+158668,Logic,Logic
+158675,Logic,Logic
+158685,Type,Type
+158700,Syntax,Syntax
+158704,Logic,Logic
+158707,Syntax,Syntax
+158739,Logic,Logic
+158765,Syntax,Syntax
+158774,No Error,No Error
+158778,No Error,No Error
+158798,No Error,No Error
+158802,Logic,Logic
+158815,Logic,Logic
+158818,Logic,Logic
+158819,No Error,No Error
+158824,No Error,No Error
+158839,Logic,Logic
+158844,Key,Key
+158846,No Error,No Error
+158869,No Error,No Error
+158871,Logic,Logic
+158882,Indentation,Indentation
+158889,No Error,No Error
+158894,UnboundLocal,UnboundLocal
+158898,Other,Other
+158924,No Error,No Error
+158928,Syntax,Syntax
+158931,Name,Name
+158934,Index,Index
+158952,Name,Name
+158954,Logic,Logic
+158986,Syntax,Syntax
+158999,No Error,No Error
+159008,Logic,Logic
+159019,No Error,No Error
+159020,Logic,Logic
+159027,Type,Type
+159028,No Error,No Error
+159035,Logic,No Error
+159038,Indentation,Indentation
+159057,Logic,Logic
+159058,Logic,Logic
+159094,Syntax,Syntax
+159127,Logic,Logic
+159131,No Error,No Error
+159134,Logic,Logic
+159138,No Error,No Error
+159191,Logic,Name
+159200,Name,Name
+159211,Logic,Logic
+159215,No Error,No Error
+159234,Logic,Logic
+159239,Logic,Logic
+159245,Syntax,Syntax
+159248,Logic,Logic
+159255,Logic,Logic
+159266,Other,Other
+159269,Indentation,No Error
+159284,Logic,Logic
+159326,Syntax,Syntax
+159344,No Error,No Error
+159353,No Error,No Error
+159359,No Error,No Error
+159365,No Error,No Error
+159375,Logic,Logic
+159380,No Error,No Error
+159381,Logic,Logic
+159385,Syntax,Syntax
+159411,Syntax,Syntax
+159415,No Error,No Error
+159420,Logic,Logic
+159424,Type,Type
+159441,Logic,Logic
+159446,No Error,No Error
+159454,Value,Value
+159460,No Error,No Error
+159470,No Error,No Error
+159486,Logic,Logic
+159501,Logic,Logic
+159507,Syntax,Syntax
+159522,Syntax,Syntax
+159523,Logic,Logic
+159525,Logic,Logic
+159530,Logic,Logic
+159565,Logic,Logic
+159596,Type,Type
+159624,No Error,No Error
+159652,No Error,No Error
+159667,Logic,Logic
+159676,Logic,Logic
+159682,Logic,Logic
+159688,No Error,No Error
+159701,No Error,No Error
+159704,Logic,Logic
+159715,Logic,Logic
+159719,Logic,Logic
+159734,Logic,Logic
+159741,Syntax,Syntax
+159745,No Error,No Error
+159747,UnboundLocal,UnboundLocal
+159786,Recursion,Recursion
+159801,Logic,Type
+159811,Syntax,Syntax
+159843,No Error,No Error
+159848,Logic,Type
+159880,Logic,Logic
+159882,Logic,Logic
+159907,Name,Name
+159951,Syntax,Syntax
+159952,No Error,No Error
+159953,Logic,Logic
+159954,No Error,No Error
+159986,Name,Name

@@ -1,0 +1,9 @@
+SYSTEM:
+You split feedback on student programs into atomic factual claims for evaluation.
+USER:
+List every atomic factual claim made by the following feedback about the student's program, its behaviour on inputs, its output or its error. One claim per fact. Ignore any bracketed references, advice that states no fact, and encouragement.
+
+Feedback:
+${feedback}
+
+Return JSON: {"claims": [{"text": "...", "cite": []}]}

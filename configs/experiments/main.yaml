@@ -1,0 +1,6 @@
+# Table 4, Table 5, Figure 3 to Figure 6: four configurations x three backbones x two languages
+dataset: pymeta
+split: test
+backbones: [gpt-4o, deepseek-v3, qwen2.5-coder-32b]
+configurations: [vanilla, structured, evidence, edd]
+languages: [en, zh]

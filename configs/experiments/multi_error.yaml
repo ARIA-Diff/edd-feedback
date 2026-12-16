@@ -1,0 +1,10 @@
+# Table 12: multi-error diagnosis on the PyMETA expert subset (97 submissions), GPT-4o.
+# After each diagnosis the LLM proposes a minimal patch, the patched program is re-executed
+# and diagnosed again, for up to max_repairs rounds (separate from the regeneration limit R).
+dataset: pymeta_expert
+split: expert
+mode: multi_error
+backbones: [gpt-4o]
+configurations: [vanilla]   # single-label baseline row
+languages: [en]
+max_repairs: 3

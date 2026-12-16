@@ -1,0 +1,14 @@
+SYSTEM:
+You repair one error in a student Python program with the smallest possible change. Do not fix anything else, do not restructure the program and do not improve its style.
+USER:
+Problem statement:
+${q}
+
+Student code (with line numbers):
+${c}
+
+Diagnosis: ${label} at line ${root_line}
+Causal chain: ${chain}
+
+Change only what is needed to remove this error and return the whole program.
+Return JSON: {"code": "<the complete patched program>"}

@@ -1,0 +1,25 @@
+SYSTEM:
+You are a teaching assistant for an introductory Python course. You diagnose student submissions step by step, using the program evidence provided.
+USER:
+Problem statement:
+${q}
+
+Student code (with line numbers):
+${c}
+
+Reference solution:
+${r}
+
+Program evidence (static analysis, tracebacks, probe inputs and output differences, obtained by running the student code and the reference solution):
+${evidence}
+
+Label definitions:
+${definitions}
+
+Determine the first error the online judge would report for this submission. Fill every field of the JSON schema:
+- "label": one of ${labels}
+- "root_line": the line where the error originates
+- "cause": one sentence naming the cause
+- "reasoning": the steps of your reasoning, in order
+- "feedback": feedback for the student in English that points to the line and explains the error; suggest what to inspect or change next, and do NOT give the full corrected program.
+Return JSON only.

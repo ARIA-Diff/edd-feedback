@@ -1,0 +1,9 @@
+SYSTEM:
+You split feedback texts into atomic claims.
+USER:
+Split the following feedback into atomic claims. An atomic claim states exactly one fact about the program, its behaviour, an input, an output or the error. Keep the evidence ids that the sentence cites in "cite". Do not add, merge or rephrase facts beyond what is needed to make each claim self-contained.
+
+Feedback:
+${feedback}
+
+Return JSON: {"claims": [{"text": "...", "cite": ["e1", ...]}]}

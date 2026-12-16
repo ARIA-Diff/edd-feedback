@@ -1,0 +1,13 @@
+# Table 11: GPT-4o, both languages
+dataset: pymeta
+split: test
+backbones: [gpt-4o]
+languages: [en, zh]
+variants:
+  full: {}
+  wo_static_evidence: {static_evidence: false}
+  wo_dynamic_evidence: {dynamic_evidence: false}
+  wo_structured_diagnosis: {structured_diagnosis: false}
+  wo_language_pivot: {language_pivot: false}
+  wo_claim_verification: {claim_verification: false}
+  evidence_only_no_llm: {prior_argmax: true}

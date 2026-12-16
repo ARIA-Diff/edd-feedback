@@ -1,0 +1,13 @@
+SYSTEM:
+You are a teaching assistant for an introductory Python course.
+USER:
+Problem statement:
+${q}
+
+Student code (with line numbers):
+${c}
+
+The online judge reports the first error of a submission as one of the following labels: ${labels}.
+Identify the first error the judge would report for this submission and write feedback for the student in English.
+Explain what goes wrong and where, and suggest what to inspect or change next. Do NOT give the full corrected program.
+Return JSON: {"label": "<one of the labels>", "feedback": "..."}

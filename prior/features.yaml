@@ -1,0 +1,57 @@
+# Binary evidence features phi(E) of the evidence prior g(y | E).
+# Each feature is computed by edd.prior.extract_features from the evidence atoms.
+# `favours` documents the labels the feature is expected to support; the fitted
+# weights are in weights.csv (one row per feature, one column per label).
+features:
+  # --- static: parse and indentation -------------------------------------
+  - {name: parse_ok, kind: static, description: source compiles without error, favours: {No Error: 0.6, Logic: 0.6}}
+  - {name: mixed_tabs_spaces, kind: static, description: a logical line mixes tabs and spaces, favours: {Tab: 2.0}}
+  - {name: tab_in_source, kind: static, description: the source contains a tab character, favours: {Tab: 1.2, Indentation: 0.4}}
+  - {name: inconsistent_dedent, kind: static, description: a dedent does not match any outer indentation level, favours: {Indentation: 1.8}}
+  - {name: deep_nesting, kind: static, description: nesting depth of blocks is at least four, favours: {Logic: 0.3}}
+  # --- static: scope ---------------------------------------------------------
+  - {name: use_before_def_unexecuted, kind: static, description: UseBeforeDef atom on a branch that no probe executes, favours: {Name: 1.4, UnboundLocal: 0.6}}
+  - {name: local_shadows_global, kind: static, description: a function assigns a name that is also global and reads it first, favours: {UnboundLocal: 2.1}}
+  - {name: augassign_on_global, kind: static, description: augmented assignment to a module-level name inside a function, favours: {UnboundLocal: 1.7}}
+  - {name: undefined_name_read, kind: static, description: a name is read that is never bound in any enclosing scope, favours: {Name: 2.0}}
+  - {name: misspelled_name, kind: static, description: an unbound name is within edit distance 2 of a bound name, favours: {Name: 1.5}}
+  - {name: shadowed_builtin, kind: static, description: a built-in such as list or input is rebound, favours: {Type: 0.9}}
+  - {name: del_statement, kind: static, description: the program contains a del statement, favours: {Name: 0.4, Key: 0.3}}
+  # --- static: input and output ---------------------------------------------
+  - {name: input_arity_mismatch, kind: static, description: number of input() calls differs from the input format in the statement, favours: {EOF: 1.6, Value: 0.5}}
+  - {name: input_in_loop_unbounded, kind: static, description: input() inside a while loop without a bounded condition, favours: {EOF: 1.3}}
+  - {name: int_of_split_line, kind: static, description: int() applied to a whole line that the format splits into several tokens, favours: {Value: 1.7}}
+  - {name: no_int_conversion, kind: static, description: arithmetic on the result of input() without conversion, favours: {Type: 1.6}}
+  - {name: print_format_extra, kind: static, description: output contains literal text or separators not in the format, favours: {Logic: 0.7}}
+  - {name: no_output_call, kind: static, description: the program never writes to standard output, favours: {Logic: 0.9}}
+  # --- static: data structures and control flow -----------------------------
+  - {name: dict_subscript_unguarded, kind: static, description: dictionary subscript without membership test or get, favours: {Key: 1.3}}
+  - {name: list_index_from_input, kind: static, description: a list is indexed by a value derived from input, favours: {Index: 1.2}}
+  - {name: off_by_one_range, kind: static, description: range(len(x)+1) or index i+1 inside range(len(x)), favours: {Index: 1.5}}
+  - {name: recursive_call, kind: static, description: the call graph of user functions has a cycle, favours: {Recursion: 1.0}}
+  - {name: recursion_without_base, kind: static, description: a recursive function has no return path without a recursive call, favours: {Recursion: 2.2}}
+  - {name: division_by_input, kind: static, description: a divisor is derived from input without a zero check, favours: {Other: 1.2}}
+  - {name: attribute_on_none_candidate, kind: static, description: a method is called on the result of a call that returns None, favours: {Other: 1.1}}
+  - {name: str_int_concat, kind: static, description: string concatenation with a value of numeric type, favours: {Type: 1.4}}
+  - {name: comparison_chain_suspect, kind: static, description: comparison of values of different types inferred statically, favours: {Type: 0.6, Logic: 0.4}}
+  - {name: while_true_no_break, kind: static, description: while True loop without break or return, favours: {Logic: 0.6, Other: 0.3}}
+  - {name: import_nonstd, kind: static, description: import of a module outside the standard library, favours: {Other: 1.0}}
+  # --- dynamic: sample inputs ------------------------------------------------
+  - {name: sample_all_pass, kind: dynamic, description: all sample inputs agree with the reference output, favours: {No Error: 1.9}}
+  - {name: sample_diff, kind: dynamic, description: diff atom on a sample input, favours: {Logic: 1.8}}
+  - {name: sample_diff_whitespace_only, kind: dynamic, description: sample output differs only by trailing whitespace or newlines, favours: {No Error: 0.8, Logic: 0.4}}
+  - {name: sample_timeout, kind: dynamic, description: wall-clock timeout on a sample input, favours: {Logic: 0.9, Recursion: 0.4}}
+  # --- dynamic: mutated probes -----------------------------------------------
+  - {name: mutated_all_pass, kind: dynamic, description: all mutated probes agree with the reference output, favours: {No Error: 1.5}}
+  - {name: mutated_diff, kind: dynamic, description: diff atom on a mutated probe, favours: {Logic: 1.2}}
+  - {name: mutated_diff_boundary, kind: dynamic, description: diff only on boundary-value or empty-collection probes, favours: {Logic: 0.9, Index: 0.3}}
+  - {name: mutated_exc_index, kind: dynamic, description: IndexError raised only on mutated probes, favours: {Index: 1.9}}
+  - {name: mutated_exc_key, kind: dynamic, description: KeyError raised only on mutated probes, favours: {Key: 1.9}}
+  - {name: mutated_exc_value, kind: dynamic, description: ValueError raised only on mutated probes, favours: {Value: 1.9}}
+  - {name: mutated_exc_type, kind: dynamic, description: TypeError raised only on mutated probes, favours: {Type: 1.8}}
+  - {name: mutated_exc_zero_division, kind: dynamic, description: ZeroDivisionError raised only on mutated probes, favours: {Other: 1.7}}
+  - {name: mutated_exc_recursion, kind: dynamic, description: RecursionError raised only on mutated probes, favours: {Recursion: 1.9}}
+  - {name: mutated_exc_eof, kind: dynamic, description: EOFError raised only on mutated probes, favours: {EOF: 1.8}}
+  - {name: mutated_exc_other, kind: dynamic, description: another exception class raised only on mutated probes, favours: {Other: 1.5}}
+  - {name: mutated_timeout, kind: dynamic, description: wall-clock timeout on a mutated probe, favours: {Logic: 0.6, Recursion: 0.5}}
+  - {name: unexecuted_branch, kind: dynamic, description: a branch containing a read of a name is never executed by any probe, favours: {Name: 0.5, UnboundLocal: 0.5}}

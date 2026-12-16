@@ -1,0 +1,33 @@
+# Operating point of EDD (selected on the PyMETA development split)
+edd:
+  beta: 0.6            # weight of the evidence prior in Equation (4)
+  eta: 0.4             # weight of the symbolic check in Equation (1)
+  tau: 0.70            # support threshold
+  max_rounds: 2        # R, regeneration rounds
+  n_probes: 8          # |P|, sample inputs plus validated mutations
+  languages: [en, zh]
+
+sandbox:
+  mode: docker
+  image: edd-sandbox:py3.11
+  time_limit: 2.0      # seconds, wall clock per probe
+  memory_mb: 256
+  recursion_limit: 1000
+
+nli:
+  verifier: MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7
+  checker: joeddav/xlm-roberta-large-xnli
+  semantic_encoder: sentence-transformers/LaBSE
+
+checker:
+  n_probes: 64
+  threshold_from: audits/set_C_calibration.csv
+
+decoding:
+  temperature: 0.0
+  seed: 0
+  concurrency: 16
+
+stability:
+  subset_size: 1200
+  k: 5                 # temperatures and repetitions: configs/experiments/stability.yaml

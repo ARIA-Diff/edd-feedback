@@ -1,0 +1,14 @@
+No Error: the program passes all judge tests.
+Logic: the program runs without an uncaught exception on every test but produces a wrong output on at least one test.
+Syntax: the program cannot be parsed (SyntaxError other than indentation errors).
+Name: a NameError is raised because a name is not defined.
+Type: a TypeError is raised, for example by an operation on incompatible types.
+Indentation: an IndentationError other than TabError is raised at parse time.
+UnboundLocal: an UnboundLocalError is raised because a local name is read before it is assigned.
+Key: a KeyError is raised by a missing dictionary key.
+Index: an IndexError is raised by an out-of-range index.
+Recursion: a RecursionError is raised because the maximum recursion depth is exceeded.
+EOF: an EOFError is raised because the program reads more input than is provided.
+Value: a ValueError is raised, for example by int() on a string that is not a number.
+Tab: a TabError is raised because tabs and spaces are mixed inconsistently.
+Other: any other uncaught exception, such as AttributeError, ZeroDivisionError, RuntimeError, MemoryError or ModuleNotFoundError.

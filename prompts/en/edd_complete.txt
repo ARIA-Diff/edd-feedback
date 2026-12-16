@@ -1,0 +1,20 @@
+SYSTEM:
+You complete a structured diagnosis of a student Python submission. The error label has already been determined from program evidence and must not be changed.
+USER:
+Problem statement:
+${q}
+
+Student code (with line numbers):
+${c}
+
+Evidence atoms:
+${evidence}
+
+Label: ${label}
+Rationale: ${rationale}
+
+Fill the JSON schema:
+- "root_line": the line where the error originates
+- "support": the ids of the evidence atoms that establish the diagnosis
+- "chain": the causal chain from the root line to the observed failure, as an ordered list of statements; every statement cites at least one evidence id in "cite"
+Use only evidence ids from the list above. Return JSON only.

@@ -1,0 +1,19 @@
+gpt-4o:
+  model: gpt-4o-2024-08-06
+  api_key_env: OPENAI_API_KEY
+  json_mode: json_schema
+deepseek-v3:
+  model: deepseek-chat            # DeepSeek-V3-0324 behind the API during 24 Nov - 9 Dec 2026
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  json_mode: json_object
+deepseek-v4-pro:
+  model: deepseek-v4-pro
+  base_url: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  json_mode: json_object
+qwen2.5-coder-32b:
+  model: Qwen/Qwen2.5-Coder-32B-Instruct
+  base_url: http://localhost:8000/v1   # vllm serve Qwen/Qwen2.5-Coder-32B-Instruct --tensor-parallel-size 2
+  api_key_env: VLLM_API_KEY
+  json_mode: guided_json

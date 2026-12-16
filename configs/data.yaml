@@ -1,0 +1,29 @@
+# Datasets. The PyMETA revision below is the one used for every result in the paper
+# (retrieved 20 November 2026); the test identifiers and gold labels in
+# results/pymeta_test/test_split.csv must match it exactly (edd.data.check_test_split).
+pymeta:
+  repo: CircleCat/pymeta
+  revision: 7c41e9b2d05a8f36c1e24a9d6b0f8e3175d2c94a
+  splits: {train: train, dev: validation, test: test}
+  columns:                 # our name: column in the dataset
+    submission_id: id
+    problem_id: problem_id
+    learner_id: user_id
+    statement: problem_description
+    reference: reference_solution
+    code: code
+    gold_label: all_errortype2
+  # explicit names; other spellings such as "Key Error" or "KeyError" are normalised in edd.data
+  label_map: {No Error: No Error, Logic Error: Logic, Wrong Answer: Logic, Other Error: Other}
+  expert_subset:           # every error annotated by experts; used for the multi-error evaluation
+    config: expert
+    split: test
+    labels_column: expert_errortypes
+    n: 97
+
+falconcode:
+  # FalconCode (de Freitas et al., SIGCSE 2023) is distributed under its own access terms.
+  # Export prompts, instructor tests and submissions to local_dir; the 2,000 sampled
+  # submissions are listed in results/falconcode/sample.csv.
+  local_dir: data/falconcode
+  submissions_file: submissions.csv

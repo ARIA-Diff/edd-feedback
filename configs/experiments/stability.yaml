@@ -1,0 +1,8 @@
+# Stab_5: Table 4 at T = 0.7 for every backbone and language; Figure 6a over temperatures (GPT-4o, English)
+dataset: pymeta
+split: test
+mode: stability
+configurations: [vanilla, structured, evidence, edd]
+runs:
+  table:  {backbones: [gpt-4o, deepseek-v3, qwen2.5-coder-32b], languages: [en, zh], temperatures: [0.7], repetitions: 1}
+  curve:  {backbones: [gpt-4o], languages: [en], temperatures: [0.0, 0.2, 0.4, 0.6, 0.7, 0.8, 1.0], repetitions: 5}

@@ -1,0 +1,71 @@
+# Compatibility constraint C(y, E) of EDD (Table A1 of the paper).
+#
+# A label is feasible if no rule excludes it. A rule fires when its condition
+# holds; `feasible` then lists the labels it leaves feasible ("all" means all
+# 14 labels, `except` removes labels from that set). `M` stands for the labels
+# of all exception classes raised on mutated probes. If the rules together leave
+# no label, the constraint is dropped and the MAP problem is solved over all
+# labels. Conditions are implemented in src/edd/rules.py under the same names.
+#
+# basis: cpython = CPython semantics; judge = labelling order of the PyMETA judge
+# (parse-time failure before runtime failure, a runtime exception before any
+# later behaviour, Logic Error when the program runs but fails a test);
+# static = necessary condition that holds for every input.
+
+labels: [No Error, Logic, Syntax, Name, Type, Indentation, UnboundLocal, Key, Index,
+         Recursion, EOF, Value, Tab, Other]
+
+exception_labels:
+  NameError: Name
+  UnboundLocalError: UnboundLocal
+  TypeError: Type
+  KeyError: Key
+  IndexError: Index
+  RecursionError: Recursion
+  EOFError: EOF
+  ValueError: Value
+  AttributeError: Other
+  ZeroDivisionError: Other
+  RuntimeError: Other
+  MemoryError: Other
+  ModuleNotFoundError: Other
+  ImportError: Other
+  SyntaxWarning: Other
+  __other__: Other
+
+rules:
+  - {id: 1, condition: parse_tab_error, feasible: [Tab], basis: cpython}
+  - {id: 2, condition: parse_indentation_error, feasible: [Indentation], basis: cpython}
+  - {id: 3, condition: parse_syntax_error, feasible: [Syntax], basis: cpython}
+  - {id: 4, condition: compiles, feasible: {all: true, except: [Syntax, Indentation, Tab]}, basis: [cpython, judge]}
+  - {id: 5, condition: {sample_exception: NameError}, feasible: [Name, M], basis: judge}
+  - {id: 6, condition: {sample_exception: UnboundLocalError}, feasible: [UnboundLocal, M], basis: judge}
+  - {id: 7, condition: {sample_exception: TypeError}, feasible: [Type, M], basis: judge}
+  - {id: 8, condition: {sample_exception: KeyError}, feasible: [Key, M], basis: judge}
+  - {id: 9, condition: {sample_exception: IndexError}, feasible: [Index, M], basis: judge}
+  - {id: 10, condition: {sample_exception: RecursionError}, feasible: [Recursion, M], basis: judge}
+  - {id: 11, condition: {sample_exception: EOFError}, feasible: [EOF, M], basis: judge}
+  - {id: 12, condition: {sample_exception: ValueError}, feasible: [Value, M], basis: judge}
+  - {id: 13, condition: {sample_exception: AttributeError}, feasible: [Other, M], basis: judge}
+  - {id: 14, condition: {sample_exception: ZeroDivisionError}, feasible: [Other, M], basis: judge}
+  - {id: 15, condition: {sample_exception: RuntimeError}, feasible: [Other, M], basis: judge,
+     note: RuntimeError other than RecursionError}
+  - {id: 16, condition: {sample_exception: MemoryError}, feasible: [Other, M], basis: judge}
+  - {id: 17, condition: {sample_exception: [ModuleNotFoundError, ImportError]}, feasible: [Other, M], basis: judge}
+  - {id: 18, condition: {sample_exception: __other__}, feasible: [Other, M], basis: judge,
+     note: any other uncaught exception class}
+  - {id: 19, condition: sample_exceptions_differ, feasible: union_of_5_18, basis: judge,
+     note: exceptions of different classes on different sample inputs; the test order is unknown}
+  - {id: 20, condition: sample_exception_after_mismatch, feasible: as_5_18, basis: judge,
+     note: an exception on any test precedes an output mismatch}
+  - {id: 21, condition: sample_memory_kill, feasible: [Other, M], basis: judge}
+  - {id: 22, condition: sample_stack_overflow, feasible: [Recursion, Other, M], basis: [cpython, judge]}
+  - {id: 23, condition: sample_timeout_no_exception, feasible: [Logic, Recursion, Other, M], basis: judge}
+  - {id: 24, condition: sample_diff_no_exception, feasible: {all: true, except: [No Error, Syntax, Indentation, Tab]}, basis: judge}
+  - {id: 25, condition: no_stdin_read, feasible: {all: true, except: [EOF]}, basis: static}
+  - {id: 26, condition: no_scope_binds_and_reads, feasible: {all: true, except: [UnboundLocal]}, basis: static}
+  - {id: 27, condition: all_reads_definitely_assigned, feasible: {all: true, except: [Name]}, basis: static}
+  - {id: 28, condition: call_graph_acyclic, feasible: {all: true, except: [Recursion]}, basis: static}
+  - {id: 29, condition: no_subscript_no_pop_remove, feasible: {all: true, except: [Key]}, basis: static}
+  - {id: 30, condition: no_subscript_no_pop, feasible: {all: true, except: [Index]}, basis: static}
+  - {id: 31, condition: no_tab_character, feasible: {all: true, except: [Tab]}, basis: static}

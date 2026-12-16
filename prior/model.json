@@ -1,0 +1,24 @@
+{
+  "labels": [
+    "No Error",
+    "Logic",
+    "Syntax",
+    "Name",
+    "Type",
+    "Indentation",
+    "UnboundLocal",
+    "Key",
+    "Index",
+    "Recursion",
+    "EOF",
+    "Value",
+    "Tab",
+    "Other"
+  ],
+  "n_features": 46,
+  "l2_penalty": 1.0,
+  "temperature": 1.27,
+  "fitted_on": "PyMETA training split",
+  "temperature_fitted_on": "PyMETA development split",
+  "ece_dev": 0.021
+}

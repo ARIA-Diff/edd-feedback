@@ -1,0 +1,14 @@
+No Error（无错误）：程序通过全部评测用例。
+Logic（逻辑错误）：程序在所有用例上运行时都没有未捕获的异常，但至少在一个用例上输出错误。
+Syntax（语法错误）：程序无法解析（缩进错误以外的 SyntaxError）。
+Name（名称错误）：名称未定义，抛出 NameError。
+Type（类型错误）：抛出 TypeError，例如对不兼容的类型进行运算。
+Indentation（缩进错误）：解析时抛出 TabError 以外的 IndentationError。
+UnboundLocal（局部变量未绑定错误）：局部变量在赋值之前被读取，抛出 UnboundLocalError。
+Key（键错误）：字典中不存在所访问的键，抛出 KeyError。
+Index（索引错误）：下标越界，抛出 IndexError。
+Recursion（递归错误）：超过最大递归深度，抛出 RecursionError。
+EOF（输入结束错误）：程序读取的输入多于提供的输入，抛出 EOFError。
+Value（值错误）：抛出 ValueError，例如对不是数字的字符串调用 int()。
+Tab（制表符错误）：制表符和空格混用不一致，抛出 TabError。
+Other（其他错误）：其他未捕获的异常，例如 AttributeError、ZeroDivisionError、RuntimeError、MemoryError 或 ModuleNotFoundError。

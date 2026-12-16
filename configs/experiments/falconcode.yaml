@@ -1,0 +1,5 @@
+# Table 13: transfer without refitting rules, prior or parameters (English only)
+dataset: falconcode
+backbones: [gpt-4o, deepseek-v3]
+configurations: [vanilla, structured, evidence, edd]
+languages: [en]
